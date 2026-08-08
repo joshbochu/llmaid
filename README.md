@@ -142,6 +142,12 @@ cargo test --test inspection
 Rendering aesthetics are part of the specification. Use
 `./scripts/show-gallery.sh` for a live terminal gallery or
 `./scripts/review-gallery.py --serve` for the browser review carousel.
+External comparison work starts from the deduplicated
+[37-project reference catalog](reference-projects.md) and records reproducible
+commands, outputs, failures, and review notes in the
+[comparison corpus](comparison-corpus/).
+The completed direct-Mermaid synthesis and ranked next actions are in
+[Tier A findings](comparison-corpus/FINDINGS.md).
 
 Start with [AGENTS.md](AGENTS.md) for architecture and working conventions,
 [DESIGN.md](DESIGN.md) for the rendering thesis, and [CHANGELOG.md](CHANGELOG.md)

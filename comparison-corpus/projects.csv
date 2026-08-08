@@ -1,0 +1,38 @@
+queue,slug,name,tier,canonical_url,source_kind,comparison_role,status
+01,mermaid-ascii,mermaid-ascii,A,https://github.com/AlexanderGrooff/mermaid-ascii,github,direct_mermaid_terminal,reviewed
+02,beautiful-mermaid,beautiful-mermaid,A,https://github.com/lukilabs/beautiful-mermaid,github,direct_mermaid_terminal,reviewed
+03,mermaid-rs-renderer,mermaid-rs-renderer,A,https://github.com/1jehuang/mermaid-rs-renderer,github,direct_mermaid_renderer,reviewed
+04,selkie,Selkie,A,https://github.com/btucker/selkie,github,direct_mermaid_terminal,reviewed
+05,maid,Maid,A,https://github.com/probelabs/maid,github,direct_mermaid_parser,reviewed
+06,craft-agents-mermaid,Craft Agents Mermaid,A,https://agents.craft.do/mermaid,non_github,direct_mermaid_agent,reviewed
+07,udiagram,udiagram,A,https://udiagram.com,non_github,direct_text_diagram,reviewed
+08,mermaid,Mermaid,A,https://github.com/mermaid-js/mermaid,github,semantic_reference,reviewed
+09,mermaid-cli,Mermaid CLI,A,https://github.com/mermaid-js/mermaid-cli,github,svg_reference,reviewed
+10,diagon,Diagon,B,https://github.com/ArthurSonzogni/Diagon,github,text_diagram_renderer,queued
+11,graph-easy,Graph Easy,B,https://metacpan.org/dist/Graph-Easy/view/bin/graph-easy,non_github,text_graph_renderer,queued
+12,graph-easy-online,graph-easy-online,B,https://github.com/cjlm/graph-easy-online,github,text_graph_renderer,queued
+13,dot-to-ascii,dot-to-ascii,B,https://github.com/ggerganov/dot-to-ascii,github,text_graph_renderer,queued
+14,text-diagram,text-diagram,B,https://github.com/weidagang/text-diagram,github,sequence_renderer,queued
+15,plantuml,PlantUML,B,https://github.com/plantuml/plantuml,github,text_diagram_renderer,queued
+16,d2,D2,B,https://github.com/d2lang/d2,github,text_diagram_renderer,queued
+17,kroki,Kroki,B,https://github.com/yuzutech/kroki,github,rendering_gateway,queued
+18,svgbob,Svgbob,B,https://github.com/ivanceras/svgbob,github,ascii_graphics_renderer,queued
+19,typograms,Typograms,B,https://github.com/google/typograms,github,ascii_graphics_renderer,queued
+20,markdeep,Markdeep,B,https://github.com/morgan3d/markdeep,github,document_diagram_renderer,queued
+21,ditaa,ditaa,B,https://github.com/stathissideris/ditaa,github,ascii_graphics_renderer,queued
+22,protocol,Protocol,B,https://github.com/luismartingarcia/protocol,github,packet_diagram_renderer,queued
+23,goat,GOAT,B,https://github.com/blampe/goat,github,ascii_graphics_renderer,queued
+24,phart,phart,B,https://github.com/scottvr/phart,github,text_graph_renderer,queued
+25,keenwrite,KeenWrite,B,https://keenwrite.com,non_github,document_diagram_renderer,queued
+26,pikchr,Pikchr,B,https://pikchr.org,non_github,text_diagram_renderer,queued
+27,swimlanes,Swimlanes,B,https://swimlanes.io,non_github,sequence_renderer,queued
+28,textart-sequence,TextArt Sequence,B,https://textart.io/sequence,non_github,sequence_renderer,queued
+29,asciiflow,ASCIIFLOW,C,https://github.com/lewish/asciiflow,github,diagram_editor,queued
+30,uniline,Uniline,C,https://github.com/tbanel/uniline,github,diagram_editor,queued
+31,asciigrid,asciigrid,C,https://github.com/mbarkhau/asciigrid,github,diagram_editor,queued
+32,monodraw,Monodraw,C,https://monodraw.helftone.com,non_github,diagram_editor,queued
+33,diagwiz,Diagwiz,C,https://diagwiz.io/playground/,non_github,diagram_editor,queued
+34,unicodeplots,UnicodePlots,C,https://github.com/JuliaPlots/UnicodePlots.jl,github,terminal_visualization,queued
+35,diagrams,diagrams,C,https://github.com/mingrammer/diagrams,github,code_diagram_renderer,queued
+36,midtown,Midtown,C,https://github.com/btucker/midtown,github,agent_tooling,queued
+37,noodles,Noodles,C,https://github.com/unslop-xyz/noodles,github,code_exploration,queued

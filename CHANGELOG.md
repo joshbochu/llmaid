@@ -6,6 +6,22 @@ Decision entries explain *why*, so future work doesn't relitigate them.
 ## [Unreleased]
 
 ### Added
+- A comparison corpus now turns the two recursively scanned Hacker News
+  Mermaid/ASCII threads into a deduplicated 37-project queue: 28 canonical
+  GitHub repositories plus nine standalone projects. `reference-projects.md`
+  retains source provenance, homepages, integration evidence, named formats,
+  and bounded-crawl exclusions without counting duplicate URLs as projects.
+  `comparison-corpus/` defines 14 committed representative cases, exact result
+  statuses, third-party execution safety, and a raw evidence contract. The
+  corpus deliberately records topology-specific observations rather than a
+  scalar competitor or beauty score. The nine-project direct-Mermaid tier is
+  complete with 126 case results, pinned commands/outputs, deterministic
+  repeats, syntax-profile boundaries, and a stack-head llmaid baseline. Its
+  synthesis validates the scanner, group-endpoint, terminal-decoration,
+  crossing, and sequence-compatibility stack; separates duplicate hosted and
+  official engine surfaces; and ranks machine-readable parser diagnostics,
+  exact closure of eight unclassified quality compositions, and local gallery
+  workflow improvements ahead of selective translated Tier B reviews.
 - Sequence terminal compatibility (B43): the focused sequence slice now
   recognizes the ten common Mermaid message operators in longest-first order,
   retaining orthogonal solid/dotted line style, filled/open/cross/none target

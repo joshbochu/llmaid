@@ -1,0 +1,1028 @@
+[
+  {
+    "case_id": "flow-pipeline",
+    "priority": "P0",
+    "exit_code": 0,
+    "repeat_exit_code": 0,
+    "byte_deterministic": true,
+    "semantic_summary_equal": true,
+    "first": {
+      "root": {
+        "width": "100%",
+        "height": null,
+        "viewBox": "0 0 678.484375 70",
+        "class": "flowchart",
+        "aria_roledescription": "flowchart-v2"
+      },
+      "counts": {
+        "path": 10,
+        "rect": 8,
+        "circle": 4,
+        "polygon": 1,
+        "line": 0,
+        "foreignObject": 7,
+        "data_edges": 3,
+        "edge_paths": 1,
+        "messages": 0,
+        "clusters": 0,
+        "actors": 0,
+        "mindmap_nodes": 0
+      },
+      "texts": [
+        "scan",
+        "parse",
+        "eval",
+        "source",
+        "Vec",
+        "Expr AST",
+        "Value"
+      ]
+    },
+    "repeat": {
+      "root": {
+        "width": "100%",
+        "height": null,
+        "viewBox": "0 0 678.484375 70",
+        "class": "flowchart",
+        "aria_roledescription": "flowchart-v2"
+      },
+      "counts": {
+        "path": 10,
+        "rect": 8,
+        "circle": 4,
+        "polygon": 1,
+        "line": 0,
+        "foreignObject": 7,
+        "data_edges": 3,
+        "edge_paths": 1,
+        "messages": 0,
+        "clusters": 0,
+        "actors": 0,
+        "mindmap_nodes": 0
+      },
+      "texts": [
+        "scan",
+        "parse",
+        "eval",
+        "source",
+        "Vec",
+        "Expr AST",
+        "Value"
+      ]
+    }
+  },
+  {
+    "case_id": "flow-scanner",
+    "priority": "P0",
+    "exit_code": 1,
+    "repeat_exit_code": 1,
+    "byte_deterministic": true,
+    "semantic_summary_equal": true,
+    "first": {
+      "root": {
+        "width": null,
+        "height": null,
+        "viewBox": null,
+        "class": null,
+        "aria_roledescription": null
+      },
+      "counts": {
+        "path": 0,
+        "rect": 0,
+        "circle": 0,
+        "polygon": 0,
+        "line": 0,
+        "foreignObject": 0,
+        "data_edges": 0,
+        "edge_paths": 0,
+        "messages": 0,
+        "clusters": 0,
+        "actors": 0,
+        "mindmap_nodes": 0
+      },
+      "texts": []
+    },
+    "repeat": {
+      "root": {
+        "width": null,
+        "height": null,
+        "viewBox": null,
+        "class": null,
+        "aria_roledescription": null
+      },
+      "counts": {
+        "path": 0,
+        "rect": 0,
+        "circle": 0,
+        "polygon": 0,
+        "line": 0,
+        "foreignObject": 0,
+        "data_edges": 0,
+        "edge_paths": 0,
+        "messages": 0,
+        "clusters": 0,
+        "actors": 0,
+        "mindmap_nodes": 0
+      },
+      "texts": []
+    }
+  },
+  {
+    "case_id": "flow-subgraph-endpoints",
+    "priority": "P0",
+    "exit_code": 0,
+    "repeat_exit_code": 0,
+    "byte_deterministic": true,
+    "semantic_summary_equal": true,
+    "first": {
+      "root": {
+        "width": "100%",
+        "height": null,
+        "viewBox": "0 0 556.65625 344",
+        "class": "flowchart",
+        "aria_roledescription": "flowchart-v2"
+      },
+      "counts": {
+        "path": 10,
+        "rect": 10,
+        "circle": 4,
+        "polygon": 1,
+        "line": 0,
+        "foreignObject": 9,
+        "data_edges": 3,
+        "edge_paths": 2,
+        "messages": 0,
+        "clusters": 4,
+        "actors": 0,
+        "mindmap_nodes": 0
+      },
+      "texts": [
+        "Platform",
+        "Workers",
+        "Build",
+        "Verify",
+        "Source",
+        "Publish"
+      ]
+    },
+    "repeat": {
+      "root": {
+        "width": "100%",
+        "height": null,
+        "viewBox": "0 0 556.65625 344",
+        "class": "flowchart",
+        "aria_roledescription": "flowchart-v2"
+      },
+      "counts": {
+        "path": 10,
+        "rect": 10,
+        "circle": 4,
+        "polygon": 1,
+        "line": 0,
+        "foreignObject": 9,
+        "data_edges": 3,
+        "edge_paths": 2,
+        "messages": 0,
+        "clusters": 4,
+        "actors": 0,
+        "mindmap_nodes": 0
+      },
+      "texts": [
+        "Platform",
+        "Workers",
+        "Build",
+        "Verify",
+        "Source",
+        "Publish"
+      ]
+    }
+  },
+  {
+    "case_id": "flow-terminal-decorations",
+    "priority": "P0",
+    "exit_code": 0,
+    "repeat_exit_code": 0,
+    "byte_deterministic": true,
+    "semantic_summary_equal": true,
+    "first": {
+      "root": {
+        "width": "100%",
+        "height": null,
+        "viewBox": "0 0 443.890625 70",
+        "class": "flowchart",
+        "aria_roledescription": "flowchart-v2"
+      },
+      "counts": {
+        "path": 10,
+        "rect": 8,
+        "circle": 4,
+        "polygon": 1,
+        "line": 0,
+        "foreignObject": 7,
+        "data_edges": 3,
+        "edge_paths": 1,
+        "messages": 0,
+        "clusters": 0,
+        "actors": 0,
+        "mindmap_nodes": 0
+      },
+      "texts": [
+        "A",
+        "B",
+        "C",
+        "D"
+      ]
+    },
+    "repeat": {
+      "root": {
+        "width": "100%",
+        "height": null,
+        "viewBox": "0 0 443.890625 70",
+        "class": "flowchart",
+        "aria_roledescription": "flowchart-v2"
+      },
+      "counts": {
+        "path": 10,
+        "rect": 8,
+        "circle": 4,
+        "polygon": 1,
+        "line": 0,
+        "foreignObject": 7,
+        "data_edges": 3,
+        "edge_paths": 1,
+        "messages": 0,
+        "clusters": 0,
+        "actors": 0,
+        "mindmap_nodes": 0
+      },
+      "texts": [
+        "A",
+        "B",
+        "C",
+        "D"
+      ]
+    }
+  },
+  {
+    "case_id": "sequence-core",
+    "priority": "P0",
+    "exit_code": 0,
+    "repeat_exit_code": 0,
+    "byte_deterministic": true,
+    "semantic_summary_equal": true,
+    "first": {
+      "root": {
+        "width": "100%",
+        "height": null,
+        "viewBox": "-50 -10 450 263",
+        "class": null,
+        "aria_roledescription": "sequence"
+      },
+      "counts": {
+        "path": 10,
+        "rect": 2,
+        "circle": 3,
+        "polygon": 0,
+        "line": 12,
+        "foreignObject": 0,
+        "data_edges": 0,
+        "edge_paths": 0,
+        "messages": 2,
+        "clusters": 0,
+        "actors": 10,
+        "mindmap_nodes": 0
+      },
+      "texts": [
+        "Client",
+        "Client",
+        "Application API",
+        "request",
+        "response",
+        "Application API"
+      ]
+    },
+    "repeat": {
+      "root": {
+        "width": "100%",
+        "height": null,
+        "viewBox": "-50 -10 450 263",
+        "class": null,
+        "aria_roledescription": "sequence"
+      },
+      "counts": {
+        "path": 10,
+        "rect": 2,
+        "circle": 3,
+        "polygon": 0,
+        "line": 12,
+        "foreignObject": 0,
+        "data_edges": 0,
+        "edge_paths": 0,
+        "messages": 2,
+        "clusters": 0,
+        "actors": 10,
+        "mindmap_nodes": 0
+      },
+      "texts": [
+        "Client",
+        "Client",
+        "Application API",
+        "request",
+        "response",
+        "Application API"
+      ]
+    }
+  },
+  {
+    "case_id": "sequence-compat",
+    "priority": "P0",
+    "exit_code": 0,
+    "repeat_exit_code": 0,
+    "byte_deterministic": true,
+    "semantic_summary_equal": true,
+    "first": {
+      "root": {
+        "width": "100%",
+        "height": null,
+        "viewBox": "-50 -10 650 891",
+        "class": null,
+        "aria_roledescription": "sequence"
+      },
+      "counts": {
+        "path": 11,
+        "rect": 8,
+        "circle": 1,
+        "polygon": 0,
+        "line": 24,
+        "foreignObject": 0,
+        "data_edges": 0,
+        "edge_paths": 0,
+        "messages": 15,
+        "clusters": 0,
+        "actors": 15,
+        "mindmap_nodes": 0
+      },
+      "texts": [
+        "Worker",
+        "API",
+        "Client",
+        "Worker",
+        "API",
+        "Client",
+        "call",
+        "1",
+        "work",
+        "2",
+        "done",
+        "3",
+        "reply",
+        "4",
+        "self call",
+        "5",
+        "fire",
+        "trace",
+        "stop",
+        "dashed stop",
+        "open",
+        "dashed open",
+        "duplex",
+        "dashed duplex",
+        "resume",
+        "7",
+        "finish",
+        "9"
+      ]
+    },
+    "repeat": {
+      "root": {
+        "width": "100%",
+        "height": null,
+        "viewBox": "-50 -10 650 891",
+        "class": null,
+        "aria_roledescription": "sequence"
+      },
+      "counts": {
+        "path": 11,
+        "rect": 8,
+        "circle": 1,
+        "polygon": 0,
+        "line": 24,
+        "foreignObject": 0,
+        "data_edges": 0,
+        "edge_paths": 0,
+        "messages": 15,
+        "clusters": 0,
+        "actors": 15,
+        "mindmap_nodes": 0
+      },
+      "texts": [
+        "Worker",
+        "API",
+        "Client",
+        "Worker",
+        "API",
+        "Client",
+        "call",
+        "1",
+        "work",
+        "2",
+        "done",
+        "3",
+        "reply",
+        "4",
+        "self call",
+        "5",
+        "fire",
+        "trace",
+        "stop",
+        "dashed stop",
+        "open",
+        "dashed open",
+        "duplex",
+        "dashed duplex",
+        "resume",
+        "7",
+        "finish",
+        "9"
+      ]
+    }
+  },
+  {
+    "case_id": "sequence-controls",
+    "priority": "P0",
+    "exit_code": 0,
+    "repeat_exit_code": 0,
+    "byte_deterministic": true,
+    "semantic_summary_equal": true,
+    "first": {
+      "root": {
+        "width": "100%",
+        "height": null,
+        "viewBox": "-50 -10 450 519",
+        "class": null,
+        "aria_roledescription": "sequence"
+      },
+      "counts": {
+        "path": 10,
+        "rect": 4,
+        "circle": 1,
+        "polygon": 3,
+        "line": 18,
+        "foreignObject": 0,
+        "data_edges": 0,
+        "edge_paths": 0,
+        "messages": 3,
+        "clusters": 0,
+        "actors": 10,
+        "mindmap_nodes": 0
+      },
+      "texts": [
+        "API",
+        "Client",
+        "API",
+        "Client",
+        "opt",
+        "[retryable]",
+        "alt",
+        "[accepted]",
+        "[rejected]",
+        "loop",
+        "[Retry request]",
+        "request",
+        "success",
+        "retry"
+      ]
+    },
+    "repeat": {
+      "root": {
+        "width": "100%",
+        "height": null,
+        "viewBox": "-50 -10 450 519",
+        "class": null,
+        "aria_roledescription": "sequence"
+      },
+      "counts": {
+        "path": 10,
+        "rect": 4,
+        "circle": 1,
+        "polygon": 3,
+        "line": 18,
+        "foreignObject": 0,
+        "data_edges": 0,
+        "edge_paths": 0,
+        "messages": 3,
+        "clusters": 0,
+        "actors": 10,
+        "mindmap_nodes": 0
+      },
+      "texts": [
+        "API",
+        "Client",
+        "API",
+        "Client",
+        "opt",
+        "[retryable]",
+        "alt",
+        "[accepted]",
+        "[rejected]",
+        "loop",
+        "[Retry request]",
+        "request",
+        "success",
+        "retry"
+      ]
+    }
+  },
+  {
+    "case_id": "flow-edge-labels",
+    "priority": "P1",
+    "exit_code": 0,
+    "repeat_exit_code": 0,
+    "byte_deterministic": true,
+    "semantic_summary_equal": true,
+    "first": {
+      "root": {
+        "width": "100%",
+        "height": null,
+        "viewBox": "0 0 359.484375 172",
+        "class": "flowchart",
+        "aria_roledescription": "flowchart-v2"
+      },
+      "counts": {
+        "path": 12,
+        "rect": 6,
+        "circle": 4,
+        "polygon": 1,
+        "line": 0,
+        "foreignObject": 8,
+        "data_edges": 5,
+        "edge_paths": 1,
+        "messages": 0,
+        "clusters": 0,
+        "actors": 0,
+        "mindmap_nodes": 0
+      },
+      "texts": [
+        "scan",
+        "retry",
+        "emit",
+        "A",
+        "B",
+        "C"
+      ]
+    },
+    "repeat": {
+      "root": {
+        "width": "100%",
+        "height": null,
+        "viewBox": "0 0 359.484375 172",
+        "class": "flowchart",
+        "aria_roledescription": "flowchart-v2"
+      },
+      "counts": {
+        "path": 12,
+        "rect": 6,
+        "circle": 4,
+        "polygon": 1,
+        "line": 0,
+        "foreignObject": 8,
+        "data_edges": 5,
+        "edge_paths": 1,
+        "messages": 0,
+        "clusters": 0,
+        "actors": 0,
+        "mindmap_nodes": 0
+      },
+      "texts": [
+        "scan",
+        "retry",
+        "emit",
+        "A",
+        "B",
+        "C"
+      ]
+    }
+  },
+  {
+    "case_id": "flow-crossing-order",
+    "priority": "P1",
+    "exit_code": 0,
+    "repeat_exit_code": 0,
+    "byte_deterministic": true,
+    "semantic_summary_equal": true,
+    "first": {
+      "root": {
+        "width": "100%",
+        "height": null,
+        "viewBox": "0 0 324.828125 278",
+        "class": "flowchart",
+        "aria_roledescription": "flowchart-v2"
+      },
+      "counts": {
+        "path": 11,
+        "rect": 12,
+        "circle": 4,
+        "polygon": 1,
+        "line": 0,
+        "foreignObject": 10,
+        "data_edges": 4,
+        "edge_paths": 1,
+        "messages": 0,
+        "clusters": 0,
+        "actors": 0,
+        "mindmap_nodes": 0
+      },
+      "texts": [
+        "A",
+        "B",
+        "C",
+        "D",
+        "E",
+        "F"
+      ]
+    },
+    "repeat": {
+      "root": {
+        "width": "100%",
+        "height": null,
+        "viewBox": "0 0 324.828125 278",
+        "class": "flowchart",
+        "aria_roledescription": "flowchart-v2"
+      },
+      "counts": {
+        "path": 11,
+        "rect": 12,
+        "circle": 4,
+        "polygon": 1,
+        "line": 0,
+        "foreignObject": 10,
+        "data_edges": 4,
+        "edge_paths": 1,
+        "messages": 0,
+        "clusters": 0,
+        "actors": 0,
+        "mindmap_nodes": 0
+      },
+      "texts": [
+        "A",
+        "B",
+        "C",
+        "D",
+        "E",
+        "F"
+      ]
+    }
+  },
+  {
+    "case_id": "state-core",
+    "priority": "P1",
+    "exit_code": 0,
+    "repeat_exit_code": 0,
+    "byte_deterministic": true,
+    "semantic_summary_equal": true,
+    "first": {
+      "root": {
+        "width": "100%",
+        "height": null,
+        "viewBox": "0 0 625.6762084960938 84",
+        "class": "statediagram",
+        "aria_roledescription": "stateDiagram"
+      },
+      "counts": {
+        "path": 9,
+        "rect": 4,
+        "circle": 1,
+        "polygon": 0,
+        "line": 0,
+        "foreignObject": 6,
+        "data_edges": 4,
+        "edge_paths": 1,
+        "messages": 0,
+        "clusters": 0,
+        "actors": 0,
+        "mindmap_nodes": 0
+      },
+      "texts": [
+        "request received",
+        "retry",
+        "complete",
+        "Waiting for request",
+        "Processing"
+      ]
+    },
+    "repeat": {
+      "root": {
+        "width": "100%",
+        "height": null,
+        "viewBox": "0 0 625.6762084960938 84",
+        "class": "statediagram",
+        "aria_roledescription": "stateDiagram"
+      },
+      "counts": {
+        "path": 9,
+        "rect": 4,
+        "circle": 1,
+        "polygon": 0,
+        "line": 0,
+        "foreignObject": 6,
+        "data_edges": 4,
+        "edge_paths": 1,
+        "messages": 0,
+        "clusters": 0,
+        "actors": 0,
+        "mindmap_nodes": 0
+      },
+      "texts": [
+        "request received",
+        "retry",
+        "complete",
+        "Waiting for request",
+        "Processing"
+      ]
+    }
+  },
+  {
+    "case_id": "class-relations",
+    "priority": "P1",
+    "exit_code": 0,
+    "repeat_exit_code": 0,
+    "byte_deterministic": false,
+    "semantic_summary_equal": true,
+    "first": {
+      "root": {
+        "width": "100%",
+        "height": null,
+        "viewBox": "0 0 781.03125 100",
+        "class": "classDiagram",
+        "aria_roledescription": "class"
+      },
+      "counts": {
+        "path": 38,
+        "rect": 0,
+        "circle": 4,
+        "polygon": 2,
+        "line": 0,
+        "foreignObject": 9,
+        "data_edges": 4,
+        "edge_paths": 1,
+        "messages": 0,
+        "clusters": 0,
+        "actors": 0,
+        "mindmap_nodes": 0
+      },
+      "texts": [
+        "inherits",
+        "owns",
+        "calls",
+        "implements",
+        "Base",
+        "Service",
+        "Worker",
+        "Port",
+        "Contract"
+      ]
+    },
+    "repeat": {
+      "root": {
+        "width": "100%",
+        "height": null,
+        "viewBox": "0 0 781.03125 100",
+        "class": "classDiagram",
+        "aria_roledescription": "class"
+      },
+      "counts": {
+        "path": 38,
+        "rect": 0,
+        "circle": 4,
+        "polygon": 2,
+        "line": 0,
+        "foreignObject": 9,
+        "data_edges": 4,
+        "edge_paths": 1,
+        "messages": 0,
+        "clusters": 0,
+        "actors": 0,
+        "mindmap_nodes": 0
+      },
+      "texts": [
+        "inherits",
+        "owns",
+        "calls",
+        "implements",
+        "Base",
+        "Service",
+        "Worker",
+        "Port",
+        "Contract"
+      ]
+    }
+  },
+  {
+    "case_id": "er-cardinalities",
+    "priority": "P1",
+    "exit_code": 1,
+    "repeat_exit_code": 1,
+    "byte_deterministic": true,
+    "semantic_summary_equal": true,
+    "first": {
+      "root": {
+        "width": null,
+        "height": null,
+        "viewBox": null,
+        "class": null,
+        "aria_roledescription": null
+      },
+      "counts": {
+        "path": 0,
+        "rect": 0,
+        "circle": 0,
+        "polygon": 0,
+        "line": 0,
+        "foreignObject": 0,
+        "data_edges": 0,
+        "edge_paths": 0,
+        "messages": 0,
+        "clusters": 0,
+        "actors": 0,
+        "mindmap_nodes": 0
+      },
+      "texts": []
+    },
+    "repeat": {
+      "root": {
+        "width": null,
+        "height": null,
+        "viewBox": null,
+        "class": null,
+        "aria_roledescription": null
+      },
+      "counts": {
+        "path": 0,
+        "rect": 0,
+        "circle": 0,
+        "polygon": 0,
+        "line": 0,
+        "foreignObject": 0,
+        "data_edges": 0,
+        "edge_paths": 0,
+        "messages": 0,
+        "clusters": 0,
+        "actors": 0,
+        "mindmap_nodes": 0
+      },
+      "texts": []
+    }
+  },
+  {
+    "case_id": "mindmap-balanced",
+    "priority": "P1",
+    "exit_code": 0,
+    "repeat_exit_code": 0,
+    "byte_deterministic": true,
+    "semantic_summary_equal": true,
+    "first": {
+      "root": {
+        "width": "100%",
+        "height": null,
+        "viewBox": "5 5 407.41876220703125 430.967529296875",
+        "class": "mindmapDiagram",
+        "aria_roledescription": "mindmap"
+      },
+      "counts": {
+        "path": 15,
+        "rect": 7,
+        "circle": 1,
+        "polygon": 1,
+        "line": 6,
+        "foreignObject": 13,
+        "data_edges": 6,
+        "edge_paths": 1,
+        "messages": 0,
+        "clusters": 0,
+        "actors": 0,
+        "mindmap_nodes": 7
+      },
+      "texts": [
+        "Agent loop",
+        "Understand",
+        "Read contracts",
+        "Inspect code",
+        "Build",
+        "Test first",
+        "Verify output"
+      ]
+    },
+    "repeat": {
+      "root": {
+        "width": "100%",
+        "height": null,
+        "viewBox": "5 5 407.41876220703125 430.967529296875",
+        "class": "mindmapDiagram",
+        "aria_roledescription": "mindmap"
+      },
+      "counts": {
+        "path": 15,
+        "rect": 7,
+        "circle": 1,
+        "polygon": 1,
+        "line": 6,
+        "foreignObject": 13,
+        "data_edges": 6,
+        "edge_paths": 1,
+        "messages": 0,
+        "clusters": 0,
+        "actors": 0,
+        "mindmap_nodes": 7
+      },
+      "texts": [
+        "Agent loop",
+        "Understand",
+        "Read contracts",
+        "Inspect code",
+        "Build",
+        "Test first",
+        "Verify output"
+      ]
+    }
+  },
+  {
+    "case_id": "timeline-sectioned",
+    "priority": "P1",
+    "exit_code": 0,
+    "repeat_exit_code": 0,
+    "byte_deterministic": true,
+    "semantic_summary_equal": true,
+    "first": {
+      "root": {
+        "width": "100%",
+        "height": null,
+        "viewBox": "100 -61 1190 594.3999938964844",
+        "class": null,
+        "aria_roledescription": "timeline"
+      },
+      "counts": {
+        "path": 11,
+        "rect": 0,
+        "circle": 0,
+        "polygon": 0,
+        "line": 15,
+        "foreignObject": 0,
+        "data_edges": 0,
+        "edge_paths": 0,
+        "messages": 0,
+        "clusters": 0,
+        "actors": 0,
+        "mindmap_nodes": 0
+      },
+      "texts": [
+        "Foundation",
+        "Q1",
+        "Parser",
+        "Q2",
+        "Renderer",
+        "Adoption",
+        "Q3",
+        "Documentation",
+        "Q4",
+        "Release",
+        "Delivery roadmap"
+      ]
+    },
+    "repeat": {
+      "root": {
+        "width": "100%",
+        "height": null,
+        "viewBox": "100 -61 1190 594.3999938964844",
+        "class": null,
+        "aria_roledescription": "timeline"
+      },
+      "counts": {
+        "path": 11,
+        "rect": 0,
+        "circle": 0,
+        "polygon": 0,
+        "line": 15,
+        "foreignObject": 0,
+        "data_edges": 0,
+        "edge_paths": 0,
+        "messages": 0,
+        "clusters": 0,
+        "actors": 0,
+        "mindmap_nodes": 0
+      },
+      "texts": [
+        "Foundation",
+        "Q1",
+        "Parser",
+        "Q2",
+        "Renderer",
+        "Adoption",
+        "Q3",
+        "Documentation",
+        "Q4",
+        "Release",
+        "Delivery roadmap"
+      ]
+    }
+  }
+]

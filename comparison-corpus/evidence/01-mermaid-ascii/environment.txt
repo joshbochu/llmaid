@@ -1,0 +1,8 @@
+project=https://github.com/AlexanderGrooff/mermaid-ascii
+commit=bfea4e16cc1d7e96a4df631d6de79f5c8665c58d
+describe=1.4.0-38-gbfea4e1
+license=MIT
+go=go1.26.1 darwin/arm64
+os=Darwin 25.4.0 arm64
+build=GOCACHE=/private/tmp/llmaid-corpus-gocache GOMODCACHE=/private/tmp/llmaid-corpus-gomodcache go build -o /private/tmp/llmaid-corpus-01-mermaid-ascii/mermaid-ascii .
+test=GOCACHE=/private/tmp/llmaid-corpus-gocache GOMODCACHE=/private/tmp/llmaid-corpus-gomodcache go test ./...

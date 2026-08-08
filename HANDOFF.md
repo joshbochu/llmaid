@@ -1,6 +1,6 @@
 # Handoff — llmaid
 
-Last updated: 2026-07-31 — semantic self-verification is landed; breadth remains paused.
+Last updated: 2026-08-03 — the compatibility stack and direct-Mermaid comparison tier are complete.
 
 ## What this project is
 
@@ -18,13 +18,13 @@ without losing glance quality.
 3. `INSPECTION.md` — agent self-verification schema and workflow
 4. `ROADMAP.md` — phased plan (what to build next)
 5. `MATRIX.md` — capability × tool coverage checklist
-6. `BEHAVIORS.md` — shipped contracts B1–B34
-7. `CHANGELOG.md` — decisions D1–D34
+6. `BEHAVIORS.md` — shipped contracts B1–B43
+7. `CHANGELOG.md` — decisions and evidence log
 
 ## Current state
 
-**Contracts B1–B34 + Phase 0–4 current scope + Phase 6.1 hardening,
-completed Phase 6.2–6.3/6.5/6.7, and the first Phase 7 quality gates are landed.**
+**Contracts B1–B43 + Phase 0–4 current scope + Phase 6 hardening,
+the first Phase 7 quality gates, and the six-commit compatibility stack are landed.**
 
 - Pipeline: parse → flow layout → route into signed `Scene` → pure canvas render
 - Diagram dispatch: flowcharts retain their established pipeline; the sequence
@@ -104,6 +104,12 @@ completed Phase 6.2–6.3/6.5/6.7, and the first Phase 7 quality gates are lande
   preference to pass over all reviewed goldens; generated suites gate semantic
   invariants across broad topology spaces; mutation tests prove shifted or
   damaged final geometry is detected independently of layout intermediates
+- External comparison: `comparison-corpus/` completes all nine direct-Mermaid
+  surfaces with 126 pinned case results and a syntax-profile ledger. At stack
+  head all 14 llmaid cases render with zero invariant or applicable preference
+  failures; one class composition exceeds the 100-column fit target and eight
+  topology compositions remain explicitly unclassified. `FINDINGS.md` explains
+  why the catalog is a selective evidence funnel rather than a leaderboard.
 - Generated coverage: all 71 non-empty forward DAGs on 2–4 nodes render in all
   four directions (284 cases); opposite directions have exact audit signatures
 - Generated design coverage: 40 state/class/ER direction renders verify
@@ -169,6 +175,12 @@ Rounded, labels on the arrow with spaces, nothing truncated. Eyeball
 `tests/cases/*.mmd` when unsure.
 
 ## Local comparison tools
+
+The ordered 37-project inventory lives in
+[`reference-projects.md`](reference-projects.md). Use
+[`comparison-corpus/`](comparison-corpus/) for new comparisons so versions,
+commands, raw output, failures, and review notes remain reproducible instead of
+becoming unstructured matrix anecdotes.
 
 - termiflow: `tw` (`~/.cargo/bin/tw`)  
 - diagon: `node ~/dev/lox-rs/tools/diagon.mjs <seq|tree|math|table|frame|dag|grammar>`  

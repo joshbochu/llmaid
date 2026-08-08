@@ -1,0 +1,114 @@
+{
+  "surface": {
+    "title": "UDiagram",
+    "diagram_types": [
+      {
+        "value": "plantuml",
+        "text": "PlantUML"
+      },
+      {
+        "value": "mermaid",
+        "text": "Mermaid"
+      }
+    ],
+    "formats": [
+      {
+        "value": "svg",
+        "text": "SVG"
+      },
+      {
+        "value": "text-unicode",
+        "text": "Text (Unicode)"
+      },
+      {
+        "value": "text-ascii",
+        "text": "Text (ASCII)"
+      }
+    ],
+    "template_names": [
+      "Templates...",
+      "Sequence Diagram",
+      "Flowchart",
+      "Class Diagram",
+      "Gantt Chart"
+    ],
+    "status": "Error"
+  },
+  "initial_requests": [
+    {
+      "method": "GET",
+      "url": "https://udiagram.com/",
+      "post_data": ""
+    },
+    {
+      "method": "GET",
+      "url": "https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@400;500&family=Outfit:wght@400;500;600&display=swap",
+      "post_data": ""
+    },
+    {
+      "method": "GET",
+      "url": "https://udiagram.com/bundle.css",
+      "post_data": ""
+    },
+    {
+      "method": "GET",
+      "url": "https://udiagram.com/favicon.svg",
+      "post_data": ""
+    },
+    {
+      "method": "GET",
+      "url": "https://cdnjs.cloudflare.com/ajax/libs/pako/2.1.0/pako_deflate.min.js",
+      "post_data": ""
+    },
+    {
+      "method": "GET",
+      "url": "https://udiagram.com/bundle.js",
+      "post_data": ""
+    },
+    {
+      "method": "GET",
+      "url": "https://static.cloudflareinsights.com/beacon.min.js/v4513226cdae34746b4dedf0b4dfa099e1781791509496",
+      "post_data": ""
+    },
+    {
+      "method": "GET",
+      "url": "https://udiagram.com/icons/site.webmanifest",
+      "post_data": ""
+    },
+    {
+      "method": "GET",
+      "url": "data:image/svg+xml;charset=utf-8,%3Csvg xmlns='http://www.w3.org/2000/svg' width='12' height='12' fill='%238b949e' viewBox='0 0 16 16'%3E%3Cpath d='M8 11 3 6h10l-5 5z'/%3E%3C/svg%3E",
+      "post_data": ""
+    },
+    {
+      "method": "GET",
+      "url": "https://fonts.gstatic.com/s/outfit/v15/QGYvz_MVcBeNP4NJtEtqUYLknw.woff2",
+      "post_data": ""
+    },
+    {
+      "method": "GET",
+      "url": "https://fonts.gstatic.com/s/jetbrainsmono/v24/tDbv2o-flEEny0FZhsfKu5WU4zr3E_BX0PnT8RD8yKwBNntkaToggR7BYRbKPxDcwgknk-4.woff2",
+      "post_data": ""
+    },
+    {
+      "method": "GET",
+      "url": "https://www.plantuml.com/plantuml/svg/~1UDgDajjA0p4GXk_p54EzBhWLg_H2QjnTq0iF5HzWkfajIxV9EaaKtzv9kz8e5Bm9WV_Zcp-7fG_88UvwvRUT7P1n1sjijXjsqPexrpk6itDJ5CLLHXXgCVQXTZQC2Ct9j1SPWipkSmmlht7UjddO1CVQiI4-XSWQkgORq8R_Wt-B5_DYFPifjPy7RvvOPJXCQfOJa3KJG0zrzJjCjfzCLyfWm3LwWaavxlP9gPLAOfZUY641AtgFv8FKsb2QstrWeEIkguHeGMwVxw71lZ_6ejVxkDGBU8d4Nv367G6PKcgOZe8LXSWMcBmyWbU6SYw9nYuFhq-FYHgSzPHZ-b17i5Gz2QtSyA5pXadhfIJoExu1wTAtmm00",
+      "post_data": ""
+    },
+    {
+      "method": "POST",
+      "url": "https://udiagram.com/cdn-cgi/rum?",
+      "post_data": "{\"memory\":{\"totalJSHeapSize\":19937471,\"usedJSHeapSize\":15394779,\"jsHeapSizeLimit\":4395630592},\"resources\":[],\"referrer\":\"\",\"eventType\":1,\"firstPaint\":412,\"firstContentfulPaint\":412,\"startTime\":1786225902570.2,\"versions\":{\"fl\":\"2024.11.0\",\"js\":\"2026.6.0\",\"timings\":2},\"pageloadId\":\"39f5b892-cecb-434b-8589-7cd52e55bb6d\",\"location\":\"https://udiagram.com/\",\"nt\":\"navigate\",\"timingsV2\":{\"nextHopProtocol\":\"h2\",\"domainLookupStart\":20.399999976158142,\"domainLookupEnd\":20.399999976158142,\"connectStart\":20.399999976158142,\"connectEnd\":45.60000002384186,\"requestStart\":45.700000047683716,\"responseStart\":234,\"responseEnd\":239.39999997615814,\"domInteractive\":1038.7000000476837,\"domComplete\":1042.1000000238419,\"loadEventStart\":1042.1000000238419,\"loadEventEnd\":1042.2999999523163,\"finalResponseHeadersStart\":234,\"firstInterimResponseStart\":0,\"transferSize\":2761,\"decodedBodySize\":8198},\"dt\":\"\",\"siteToken\":\"7c4c75285a064c76b56b7ecba3af18ba\",\"st\":2}"
+    },
+    {
+      "method": "GET",
+      "url": "https://udiagram.com/favicon.svg",
+      "post_data": ""
+    },
+    {
+      "method": "GET",
+      "url": "https://udiagram.com/icons/android-chrome-192x192.png",
+      "post_data": ""
+    }
+  ]
+}

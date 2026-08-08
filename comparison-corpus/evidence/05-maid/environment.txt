@@ -1,0 +1,17 @@
+project=Maid
+canonical_url=https://github.com/probelabs/maid
+commit=c30a4ec4fa77655ef6c89618480c864655bd0e54
+describe=c30a4ec
+commit_date=2026-05-04T14:48:19+03:00
+package_version=1.0.1
+license=ISC
+install_command=npm install --ignore-scripts --no-audit --no-fund --cache /private/tmp/llmaid-corpus-05-npm-cache
+build_command=npm run build
+baseline_test_command=npm test
+baseline_test_result=103_passed_0_failed
+diagnostic_test_command=npm run test:errors:all
+diagnostic_test_result=89_passed_0_failed
+node=v22.23.1
+npm=10.9.8
+host=Darwin 25.4.0 arm64
+capture_date=2026-08-03

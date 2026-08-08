@@ -1,0 +1,18 @@
+project=Selkie
+canonical_url=https://github.com/btucker/selkie
+commit=16dda9a15ef1052248c239f256cce0cf839cc418
+describe=16dda9a
+commit_date=2026-05-01T22:04:30-05:00
+package_version=0.3.0
+license=MIT
+build_command=CARGO_TARGET_DIR=/private/tmp/llmaid-corpus-04-target CARGO_HOME=/private/tmp/llmaid-corpus-04-cargo-home cargo build --release --no-default-features --features cli --bin selkie
+test_command=CARGO_TARGET_DIR=/private/tmp/llmaid-corpus-04-target CARGO_HOME=/private/tmp/llmaid-corpus-04-cargo-home cargo test
+test_result=passed
+minimal_test_command=CARGO_TARGET_DIR=/private/tmp/llmaid-corpus-04-target CARGO_HOME=/private/tmp/llmaid-corpus-04-cargo-home cargo test --no-default-features
+minimal_test_result=failed_extract_diagrams_imports_optional_glob
+binary=/private/tmp/llmaid-corpus-04-target/release/selkie
+binary_version=selkie 0.3.0
+rustc=rustc 1.96.1 (31fca3adb 2026-06-26)
+cargo=cargo 1.96.1 (356927216 2026-06-26)
+host=Darwin 25.4.0 arm64
+capture_date=2026-08-03

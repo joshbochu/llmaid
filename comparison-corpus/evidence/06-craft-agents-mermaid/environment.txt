@@ -1,0 +1,20 @@
+access_date_local=2026-08-03
+access_timezone=America/Vancouver
+response_date_utc=Tue, 04 Aug 2026 03:53:31 GMT
+canonical_url=https://agents.craft.do/mermaid
+http_status=200
+content_type=text/html; charset=utf-8
+server=cloudflare
+cf_ray=a25a9d929b701a75-YVR
+cache_control=public, max-age=0, must-revalidate
+access_control_allow_origin=*
+etag=not_exposed
+last_modified=not_exposed
+page_sha256=95b13fdced6b8803de84a7cb81938ef6be7fac0f8668925b143d5709d51b8df9
+host_os=macOS 26.4.1 (Build 25E253)
+kernel=Darwin 25.4.0 arm64
+architecture=arm64
+interactive_browser=unavailable
+public_http_inspection=available
+authentication=not_attempted
+corpus_sources_uploaded=false

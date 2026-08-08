@@ -1,0 +1,122 @@
+[
+  {
+    "case_id": "flow-pipeline",
+    "input_path": "tests/cases/pipeline.mmd",
+    "command": [
+      "/private/tmp/llmaid-corpus-01-mermaid-ascii/mermaid-ascii",
+      "--file",
+      "/Users/jb/dev/llmaid/tests/cases/pipeline.mmd"
+    ],
+    "exit_code": 0,
+    "stdout_utf8": "┌────────┐       ┌────────────┐        ┌──────────┐       ┌───────┐\n│        │       │            │        │          │       │       │\n│ source ├─scan─►│ Vec<Token> ├─parse─►│ Expr AST ├─eval─►│ Value │\n│        │       │            │        │          │       │       │\n└────────┘       └────────────┘        └──────────┘       └───────┘",
+    "stderr_utf8": ""
+  },
+  {
+    "case_id": "flow-edge-labels",
+    "input_path": "tests/cases/edge-labels.mmd",
+    "command": [
+      "/private/tmp/llmaid-corpus-01-mermaid-ascii/mermaid-ascii",
+      "--file",
+      "/Users/jb/dev/llmaid/tests/cases/edge-labels.mmd"
+    ],
+    "exit_code": 0,
+    "stdout_utf8": "┌──────────────────┐     ┌───┐\n│                  │     │   │\n│    A -- scan     ├────►│ B │\n│                  │     │   │\n└──────────────────┘     └───┘\n                              \n                              \n                              \n                              \n                              \n┌──────────────────┐          \n│                  │          \n│ B -. retry .-> A │          \n│                  │          \n└──────────────────┘          \n                              \n                              \n                              \n                              \n                              \n┌──────────────────┐          \n│                  │          \n│ A == emit ==> C  │          \n│                  │          \n└──────────────────┘          \n                              \n                              \n                              \n                              \n                              \n┌──────────────────┐          \n│                  │          \n│     C --- A      │          \n│                  │          \n└──────────────────┘          \n                              \n                              \n                              \n                              \n                              \n┌──────────────────┐          \n│                  │          \n│     B === C      │          \n│                  │          \n└──────────────────┘          ",
+    "stderr_utf8": ""
+  },
+  {
+    "case_id": "flow-scanner",
+    "input_path": "tests/cases/scanner-quoted-entities.mmd",
+    "command": [
+      "/private/tmp/llmaid-corpus-01-mermaid-ascii/mermaid-ascii",
+      "--file",
+      "/Users/jb/dev/llmaid/tests/cases/scanner-quoted-entities.mmd"
+    ],
+    "exit_code": 1,
+    "stdout_utf8": "",
+    "stderr_utf8": "time=\"2026-08-03T20:26:55-07:00\" level=fatal msg=\"failed to parse graph diagram: unexpected tokens after graph direction: \\\"A[\\\\\\\"cache[key]; AT&amp;T\\\"\"\n"
+  },
+  {
+    "case_id": "flow-subgraph-endpoints",
+    "input_path": "tests/cases/subgraph-endpoints.mmd",
+    "command": [
+      "/private/tmp/llmaid-corpus-01-mermaid-ascii/mermaid-ascii",
+      "--file",
+      "/Users/jb/dev/llmaid/tests/cases/subgraph-endpoints.mmd"
+    ],
+    "exit_code": 0,
+    "stdout_utf8": "           ┌─────────────────────────────────┐\n           │            Platform             │\n           │                                 │\n           │                                 │\n           │ ┌─────────────────────────────┐ │\n           │ │           Workers           │ │\n           │ │                             │ │\n           │ │                             │ │\n┌────────┐ │ │ ┌─────────┐     ┌─────────┐ │ │\n│        │ │ │ │         │     │         │ │ │\n│ Source │ │ │ │  Build  │  ┌─►│ Publish │ │ │\n│        │ │ │ │         │  │  │         │ │ │\n└────┬───┘ │ │ └────┬────┘  │  └─────────┘ │ │\n     │     │ │      │       │              │ │\n     │     │ │      │       │              │ │\n     │     │ │      ├───────┤              │ │\n     │     │ │      │       │              │ │\n     │     │ │      │       │              │ │\n     │     │ │ ┌────┴────┐  │  ┌─────────┐ │ │\n     │     │ │ │         │  │  │         │ │ │\n     └─────┼─┼►│ workers │  └─►│  Verify │ │ │\n           │ │ │         │     │         │ │ │\n           │ │ └─────────┘     └─────────┘ │ │\n           │ │                             │ │\n           │ └─────────────────────────────┘ │\n           │                                 │\n           └─────────────────────────────────┘",
+    "stderr_utf8": ""
+  },
+  {
+    "case_id": "flow-terminal-decorations",
+    "input_path": "tests/cases/flow-endpoints.mmd",
+    "command": [
+      "/private/tmp/llmaid-corpus-01-mermaid-ascii/mermaid-ascii",
+      "--file",
+      "/Users/jb/dev/llmaid/tests/cases/flow-endpoints.mmd"
+    ],
+    "exit_code": 0,
+    "stdout_utf8": "┌──────────┐     ┌───┐\n│          │     │   │\n│ A o--o B │     │ D │\n│          │     │   │\n└──────────┘     └───┘\n                   ▲  \n                   │  \n                   │  \n                   │  \n                   │  \n┌──────────┐       │  \n│          │       │  \n│ B x--x C │       │  \n│          │       │  \n└──────────┘       │  \n                   │  \n                   │  \n                   │  \n                   │  \n                   │  \n┌──────────┐       │  \n│          │       │  \n│    C     ├◄──────┘  \n│          │          \n└──────────┘          ",
+    "stderr_utf8": ""
+  },
+  {
+    "case_id": "flow-crossing-order",
+    "input_path": "tests/cases/crossing-best-candidate.mmd",
+    "command": [
+      "/private/tmp/llmaid-corpus-01-mermaid-ascii/mermaid-ascii",
+      "--file",
+      "/Users/jb/dev/llmaid/tests/cases/crossing-best-candidate.mmd"
+    ],
+    "exit_code": 0,
+    "stdout_utf8": "┌───┐     ┌───┐     ┌───┐\n│   │     │   │     │   │\n│ A ├────►│ E │     │ D │\n│   │     │   │     │   │\n└─┬─┘     └───┘     └───┘\n  │                   ▲  \n  │                   │  \n  └────┐              │  \n       │              │  \n       │              │  \n┌───┐  │  ┌───┐       │  \n│   │  │  │   │       │  \n│ B │  └─►│ F │       │  \n│   │     │   │       │  \n└─┬─┘     └───┘       │  \n  │                   │  \n  │                   │  \n  │                   │  \n  │                   │  \n  │                   │  \n  │       ┌───┐       │  \n  │       │   │       │  \n  └──────►│ C ├───────┘  \n          │   │          \n          └───┘          ",
+    "stderr_utf8": ""
+  },
+  {
+    "case_id": "sequence-core",
+    "input_path": "tests/cases/sequence-core.mmd",
+    "command": [
+      "/private/tmp/llmaid-corpus-01-mermaid-ascii/mermaid-ascii",
+      "--file",
+      "/Users/jb/dev/llmaid/tests/cases/sequence-core.mmd"
+    ],
+    "exit_code": 1,
+    "stdout_utf8": "",
+    "stderr_utf8": "time=\"2026-08-03T20:26:55-07:00\" level=fatal msg=\"failed to parse sequence diagram: line 3: invalid syntax: \\\"actor API as Application API\\\"\"\n"
+  },
+  {
+    "case_id": "sequence-compat",
+    "input_path": "tests/cases/sequence-compat.mmd",
+    "command": [
+      "/private/tmp/llmaid-corpus-01-mermaid-ascii/mermaid-ascii",
+      "--file",
+      "/Users/jb/dev/llmaid/tests/cases/sequence-compat.mmd"
+    ],
+    "exit_code": 1,
+    "stdout_utf8": "",
+    "stderr_utf8": "time=\"2026-08-03T20:26:55-07:00\" level=fatal msg=\"failed to parse sequence diagram: line 8: invalid syntax: \\\"Worker-->>-API: done\\\"\"\n"
+  },
+  {
+    "case_id": "sequence-controls",
+    "input_path": "tests/cases/sequence-blocks.mmd",
+    "command": [
+      "/private/tmp/llmaid-corpus-01-mermaid-ascii/mermaid-ascii",
+      "--file",
+      "/Users/jb/dev/llmaid/tests/cases/sequence-blocks.mmd"
+    ],
+    "exit_code": 0,
+    "stdout_utf8": "    ┌────────┐     ┌─────┐\n    │ Client │     │ API │\n    └────┬───┘     └──┬──┘\n   ┌─[loop Retry request]────┐\n   │     │            │      │\n   │     │ request    │      │\n   │     ├───────────►│      │\n   │ ┌─[alt accepted]──────┐ │\n   │ │   │            │    │ │\n   │ │   │ success    │    │ │\n   │ │   │◄┈┈┈┈┈┈┈┈┈┈┈┤    │ │\n   │ ├┈[rejected]┈┈┈┈┈┈┈┈┈┈┤ │\n   │ │ ┌─[opt retryable]─┐ │ │\n   │ │ │ │            │  │ │ │\n   │ │ │ │ retry      │  │ │ │\n   │ │ │ │◄┈┈┈┈┈┈┈┈┈┈┈┤  │ │ │\n   │ │ │ │            │  │ │ │\n   │ │ └─────────────────┘ │ │\n   │ │   │            │    │ │\n   │ └─────────────────────┘ │\n   │     │            │      │\n   └─────────────────────────┘\n         │            │\n",
+    "stderr_utf8": ""
+  },
+  {
+    "case_id": "er-cardinalities",
+    "input_path": "tests/cases/er-cardinalities.mmd",
+    "command": [
+      "/private/tmp/llmaid-corpus-01-mermaid-ascii/mermaid-ascii",
+      "--file",
+      "/Users/jb/dev/llmaid/tests/cases/er-cardinalities.mmd"
+    ],
+    "exit_code": 0,
+    "stdout_utf8": "┌───┐                         ┌───────┐                     ┌───────┐\n│ A │                         │   B   │                     │   C   │\n└─┬─┘                         └─┬───┬─┘                     └─┬───┬─┘\n  └||───────exactly one───────||┘   │                         │   │\n                                    └|o──────optional───────o|┘   │\n     ┌}o──────────────────────────many──────────────────────────o{┘\n     │\n┌────┴──┐                     ┌───┐\n│   D   │                     │ E │\n└───┬───┘                     └─┬─┘\n    │                           │\n    │                           │\n    │                           │\n    └}|─────at least one──────|{┘\n",
+    "stderr_utf8": ""
+  }
+]
