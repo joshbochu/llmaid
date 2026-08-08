@@ -1,0 +1,15 @@
+order,case_id,diagram_type,input_path,claim,priority,syntax_profile
+01,flow-pipeline,flowchart,tests/cases/pipeline.mmd,simple_pipeline_alignment,P0,llmaid_extension
+02,flow-edge-labels,flowchart,tests/cases/edge-labels.mmd,parallel_and_multiline_edge_labels,P1,official_mermaid_11_16
+03,flow-scanner,flowchart,tests/cases/scanner-quoted-entities.mmd,quoted_entities_and_statement_boundaries,P0,llmaid_extension
+04,flow-subgraph-endpoints,flowchart,tests/cases/subgraph-endpoints.mmd,nested_group_containment_and_attachment,P0,official_mermaid_11_16
+05,flow-terminal-decorations,flowchart,tests/cases/flow-endpoints.mmd,circle_cross_and_bidirectional_terminals,P0,official_mermaid_11_16
+06,flow-crossing-order,flowchart,tests/cases/crossing-best-candidate.mmd,avoidable_crossing_selection,P1,official_mermaid_11_16
+07,sequence-core,sequence,tests/cases/sequence-core.mmd,participants_messages_and_styles,P0,official_mermaid_11_16
+08,sequence-compat,sequence,tests/cases/sequence-compat.mmd,operators_numbering_and_activation_shorthand,P0,official_mermaid_11_16
+09,sequence-controls,sequence,tests/cases/sequence-blocks.mmd,nested_loop_alt_opt_frames,P0,official_mermaid_11_16
+10,state-core,state,tests/cases/state-basic.mmd,states_markers_and_transitions,P1,official_mermaid_11_16
+11,class-relations,class,tests/cases/class-relations.mmd,members_relations_and_adornments,P1,official_mermaid_11_16
+12,er-cardinalities,er,tests/cases/er-cardinalities.mmd,cardinality_and_relation_semantics,P1,llmaid_extension
+13,mindmap-balanced,mindmap,tests/cases/mindmap-balanced.mmd,ordered_tree_geometry,P1,official_mermaid_11_16
+14,timeline-sectioned,timeline,tests/cases/timeline-sectioned.mmd,chronology_sections_and_events,P1,official_mermaid_11_16

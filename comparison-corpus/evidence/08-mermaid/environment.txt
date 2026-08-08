@@ -1,0 +1,22 @@
+captured_local_date=2026-08-03
+timezone=America/Vancouver
+host_os=macOS 26.4.1 (Build 25E253)
+kernel=Darwin 25.4.0 arm64
+architecture=arm64
+node=v22.23.1
+npm=10.9.8
+TERM=dumb
+NO_COLOR=1
+source_url=https://github.com/mermaid-js/mermaid
+source_commit=19563d81ebbfd6cb7b97e285bafd986ed40df130
+source_describe=@mermaid-js/examples@1.3.0-266-g19563d81e
+source_commit_date=2026-07-31T08:28:12Z
+source_checkout=/private/tmp/llmaid-corpus-08-mermaid
+run_directory=/private/tmp/llmaid-corpus-08-run
+npm_cache=/private/tmp/llmaid-corpus-08-npm-cache
+mermaid_package=11.16.0
+mermaid_npm_integrity=sha512-Zvm3kbstgdpvIJPPItlL7fppIZ3kibvc1oZIGxdvk9t6UFz6flv+Jw7FtRGKwfcI8OckmH04LqG6LlS6X4B1pA==
+jsdom_package=26.1.0
+install_command=npm --cache /private/tmp/llmaid-corpus-08-npm-cache install --ignore-scripts --no-audit --no-fund
+license=MIT
+inputs_uploaded=false

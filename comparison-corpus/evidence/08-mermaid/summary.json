@@ -1,0 +1,27 @@
+{
+  "project": "Mermaid",
+  "queue": "08",
+  "role": "official semantic reference",
+  "version": "11.16.0",
+  "commit": "19563d81ebbfd6cb7b97e285bafd986ed40df130",
+  "counts": {"native_pass": 10, "native_fail": 3, "unsupported": 0, "not_applicable": 1, "not_run": 0},
+  "official_syntax_departures": [
+    {"case_id":"flow-pipeline","issue":"Raw <Token> in an HTML-enabled quoted label is markup, not literal angle-bracket text; accepted but rendered/serialized as Vec."},
+    {"case_id":"flow-scanner","issue":"Inline %% within a semicolon-separated statement line is rejected; Mermaid comment syntax requires a comment line."},
+    {"case_id":"er-cardinalities","issue":"Multiword ER relationship labels such as exactly one and at least one must be quoted; the unquoted form is rejected."}
+  ],
+  "repeatability": {
+    "semantic_or_error_bytes_stable_cases": 14,
+    "full_capture_bytes_stable_cases": 13,
+    "unstable_case": "class-relations",
+    "unstable_reason": "RoughJS-generated class-box SVG path control points vary even with deterministicIds enabled; parsed semantic data is stable."
+  },
+  "render_scope": {
+    "svg_cases_attempted": 13,
+    "svg_cases_completed": 11,
+    "parser_rejections": 2,
+    "semantic_only_cases": ["mindmap-balanced"],
+    "geometry_assessed": false,
+    "note": "jsdom plus deterministic text-metric shims made SVG serialization possible for semantic inspection, but geometry is not an official browser baseline. Queue 09 covers the official CLI/SVG baseline."
+  }
+}

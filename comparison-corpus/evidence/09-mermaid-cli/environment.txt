@@ -1,0 +1,18 @@
+project=https://github.com/mermaid-js/mermaid-cli
+commit=111e0349a231308a0d54b4264d847f1d0852d9cb
+describe=11.16.0-12-g111e034
+commit_date=2026-08-03T19:05:03+09:00
+license=MIT
+cli_version=11.16.0
+mermaid_version=11.16.0
+mermaid_integrity=sha512-Zvm3kbstgdpvIJPPItlL7fppIZ3kibvc1oZIGxdvk9t6UFz6flv+Jw7FtRGKwfcI8OckmH04LqG6LlS6X4B1pA==
+puppeteer_version=25.2.1
+chrome=Google Chrome 151.0.7922.76
+node=v22.23.1
+npm=10.9.8
+os=macOS 26.4.1 (25E253), Darwin 25.4.0 arm64
+checkout=/private/tmp/llmaid-corpus-09-mermaid-cli-checkout
+npm_cache=/private/tmp/llmaid-corpus-09-npm-cache
+install=PUPPETEER_SKIP_DOWNLOAD=true npm_config_cache=/private/tmp/llmaid-corpus-09-npm-cache npm ci --ignore-scripts
+build=npm run prepare
+capture=node src/cli.js --quiet --puppeteerConfigFile <local-config> --input <absolute-input> --output <temporary-output.svg> --outputFormat svg --svgId corpus-svg

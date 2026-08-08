@@ -1,0 +1,108 @@
+{
+  "project": "beautiful-mermaid",
+  "queue": "02",
+  "commit": "2ac8bbbb060ca0a65a6a21f3200bd99b1587b488",
+  "primary_surface": "documented renderMermaidASCII library API, Unicode mode, colorMode none",
+  "summary": {
+    "native_pass": 3,
+    "native_fail": 9,
+    "unsupported": 2,
+    "all_ascii_repetitions_byte_stable": true,
+    "all_svg_repetitions_byte_stable": true
+  },
+  "svg_role": "Supplementary rich-output control only. SVG output is not terminal equivalence and is not used for the corpus status. It helps locate whether damage begins in shared parsing or only in the terminal renderer.",
+  "cases": [
+    {
+      "case_id": "flow-pipeline",
+      "status": "native_pass",
+      "semantic_preservation": "four nodes, three labeled edges, LR order",
+      "terminal_observation": "compact four-row single-rank render"
+    },
+    {
+      "case_id": "flow-edge-labels",
+      "status": "native_fail",
+      "semantic_preservation": "nodes remain; parallel edge semantics do not",
+      "terminal_observation": "scan/retry overlap as scany; retry is absent; edge styles collide",
+      "svg_control": "SVG retains scan, retry, and emit separately, so the worst damage is terminal-specific"
+    },
+    {
+      "case_id": "flow-scanner",
+      "status": "native_fail",
+      "semantic_preservation": "none rendered",
+      "terminal_observation": "header error on one-line semicolon form",
+      "svg_control": "same rejection"
+    },
+    {
+      "case_id": "flow-subgraph-endpoints",
+      "status": "native_fail",
+      "semantic_preservation": "group endpoint attachment and containment lost",
+      "terminal_observation": "phantom workers node; Publish incorrectly inside Workers",
+      "svg_control": "no phantom workers text node, indicating terminal conversion adds corruption"
+    },
+    {
+      "case_id": "flow-terminal-decorations",
+      "status": "native_fail",
+      "semantic_preservation": "only C <--> D remains",
+      "terminal_observation": "circle and cross edges disappear",
+      "svg_control": "same missing A-B and B-C semantics"
+    },
+    {
+      "case_id": "flow-crossing-order",
+      "status": "native_pass",
+      "semantic_preservation": "six nodes and four edges preserved",
+      "terminal_observation": "two components, no visible crossing"
+    },
+    {
+      "case_id": "sequence-core",
+      "status": "native_pass",
+      "semantic_preservation": "alias, participant order, message order, solid/dashed messages preserved",
+      "terminal_observation": "clean raster; actor renders as same box style as participant"
+    },
+    {
+      "case_id": "sequence-compat",
+      "status": "native_fail",
+      "semantic_preservation": "basic messages survive; duplex, autonumber, activation, and cross semantics do not",
+      "terminal_observation": "phantom Client<< and API<< actors; 67-column, 52-row output",
+      "svg_control": "same phantom actors, establishing parser-level duplex corruption"
+    },
+    {
+      "case_id": "sequence-controls",
+      "status": "native_fail",
+      "semantic_preservation": "labels and messages remain; frame nesting is visually false",
+      "terminal_observation": "opt [retryable] is drawn before [rejected], with malformed nested separators"
+    },
+    {
+      "case_id": "state-core",
+      "status": "native_fail",
+      "semantic_preservation": "states and request/complete remain; retry and clean pseudostates do not",
+      "terminal_observation": "request received is damaged; start pseudostate becomes an odd two-circle horizontal segment",
+      "svg_control": "SVG retains retry, so its disappearance is terminal-specific"
+    },
+    {
+      "case_id": "class-relations",
+      "status": "native_fail",
+      "semantic_preservation": "class nodes and marker families exist but raster overwrites content",
+      "terminal_observation": "Worker becomes Wo┊ker; calls and owns are damaged",
+      "svg_control": "SVG retains all four labels and relationship marker types"
+    },
+    {
+      "case_id": "er-cardinalities",
+      "status": "native_fail",
+      "semantic_preservation": "one of four relations (C-D many) disappears",
+      "terminal_observation": "exactly one and at least one labels are visibly cut by boxes; large empty canvas",
+      "svg_control": "SVG also omits the C-D many relation, establishing parser-level loss"
+    },
+    {
+      "case_id": "mindmap-balanced",
+      "status": "unsupported",
+      "semantic_preservation": "not applicable",
+      "terminal_observation": "negative-control header rejection"
+    },
+    {
+      "case_id": "timeline-sectioned",
+      "status": "unsupported",
+      "semantic_preservation": "not applicable",
+      "terminal_observation": "negative-control header rejection"
+    }
+  ]
+}

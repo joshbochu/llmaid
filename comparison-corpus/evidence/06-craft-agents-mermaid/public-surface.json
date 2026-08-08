@@ -1,0 +1,40 @@
+{
+  "url": "https://agents.craft.do/mermaid",
+  "accessed_local_date": "2026-08-03",
+  "response_date_utc": "Tue, 04 Aug 2026 03:53:31 GMT",
+  "http_status": 200,
+  "page_sha256": "95b13fdced6b8803de84a7cb81938ef6be7fac0f8668925b143d5709d51b8df9",
+  "immutable_version_exposed": false,
+  "version_text_exposed": false,
+  "etag_exposed": false,
+  "last_modified_exposed": false,
+  "page_claims": {
+    "name": "Beautiful Mermaid by Craft",
+    "stage": "Early preview — actively evolving",
+    "outputs": ["SVG", "ASCII"],
+    "diagram_families": ["flowchart", "state", "sequence", "class", "ER", "XY chart"],
+    "themes": 16,
+    "sample_sections": {
+      "flowchart": 24,
+      "state": 4,
+      "sequence": 16,
+      "class": 16,
+      "ER": 14,
+      "XY chart": 10
+    }
+  },
+  "editor_behavior_from_public_source": {
+    "input": "shared Edit Diagram textarea",
+    "action": "Save & Render",
+    "svg_call": "await renderMermaid(source, samples[index].options)",
+    "ascii_call": "renderMermaidAscii(source, editAsciiOpts)",
+    "network_submission_in_save_path": false,
+    "errors": "SVG and ASCII errors are caught and displayed independently",
+    "persistence": "edited source mutates only the in-page samples array; theme selection uses localStorage"
+  },
+  "inspection_commands": [
+    ["curl", "-L", "-sS", "-D", "-", "-o", "/dev/null", "https://agents.craft.do/mermaid"],
+    ["curl", "-L", "-sS", "https://agents.craft.do/mermaid"],
+    ["shasum", "-a", "256"]
+  ]
+}

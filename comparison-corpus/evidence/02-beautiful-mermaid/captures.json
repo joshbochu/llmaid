@@ -1,0 +1,534 @@
+[
+  {
+    "case_id": "flow-pipeline",
+    "diagram_type": "flowchart",
+    "input_path": "tests/cases/pipeline.mmd",
+    "input_sha256": "2a25330e9d72b59ef2541530282d7150e5d27d7c9893a9acac5fd1c39035deb8",
+    "repetition": 1,
+    "command": [
+      "bun",
+      "/private/tmp/llmaid-corpus-stage-02-beautiful-mermaid/render.ts",
+      "/private/tmp/llmaid-corpus-stage-02-beautiful-mermaid/inputs/flow-pipeline.mmd"
+    ],
+    "cwd": "/private/tmp/llmaid-corpus-02-beautiful-mermaid",
+    "exit_code": 0,
+    "signal": null,
+    "elapsed_ms": 146.739,
+    "stdout_utf8": "┌────────┐      ┌────────────┐       ┌──────────┐      ┌───────┐\n│        │      │            │       │          │      │       │\n│ source ├scan─►│ Vec<Token> ├─parse►│ Expr AST ├eval─►│ Value │\n│        │      │            │       │          │      │       │\n└────────┘      └────────────┘       └──────────┘      └───────┘",
+    "stderr_utf8": "",
+    "repeated_bytes_stable": true
+  },
+  {
+    "case_id": "flow-pipeline",
+    "diagram_type": "flowchart",
+    "input_path": "tests/cases/pipeline.mmd",
+    "input_sha256": "2a25330e9d72b59ef2541530282d7150e5d27d7c9893a9acac5fd1c39035deb8",
+    "repetition": 2,
+    "command": [
+      "bun",
+      "/private/tmp/llmaid-corpus-stage-02-beautiful-mermaid/render.ts",
+      "/private/tmp/llmaid-corpus-stage-02-beautiful-mermaid/inputs/flow-pipeline.mmd"
+    ],
+    "cwd": "/private/tmp/llmaid-corpus-02-beautiful-mermaid",
+    "exit_code": 0,
+    "signal": null,
+    "elapsed_ms": 136.834,
+    "stdout_utf8": "┌────────┐      ┌────────────┐       ┌──────────┐      ┌───────┐\n│        │      │            │       │          │      │       │\n│ source ├scan─►│ Vec<Token> ├─parse►│ Expr AST ├eval─►│ Value │\n│        │      │            │       │          │      │       │\n└────────┘      └────────────┘       └──────────┘      └───────┘",
+    "stderr_utf8": "",
+    "repeated_bytes_stable": true
+  },
+  {
+    "case_id": "flow-edge-labels",
+    "diagram_type": "flowchart",
+    "input_path": "tests/cases/edge-labels.mmd",
+    "input_sha256": "3613acd24a90964443b1f15d67d501074913e62c6b607b22170bcfb24d41a5da",
+    "repetition": 1,
+    "command": [
+      "bun",
+      "/private/tmp/llmaid-corpus-stage-02-beautiful-mermaid/render.ts",
+      "/private/tmp/llmaid-corpus-stage-02-beautiful-mermaid/inputs/flow-edge-labels.mmd"
+    ],
+    "cwd": "/private/tmp/llmaid-corpus-02-beautiful-mermaid",
+    "exit_code": 0,
+    "signal": null,
+    "elapsed_ms": 138.222,
+    "stdout_utf8": "┌───┐            ┌───┐\n│   │            │   │\n│ A │  ├◄┄scany┄►┤ B │\n│   │            │   │\n└─┬─┘            └─┬─┘\n  │                ┃  \n  │                ┃  \n  │                ┃  \n  │                ┃  \n  │                ┃  \n  │              ┌───┐\n  │              │   │\n  └────emit─────►┤ C │\n                 │   │\n                 └───┘",
+    "stderr_utf8": "",
+    "repeated_bytes_stable": true
+  },
+  {
+    "case_id": "flow-edge-labels",
+    "diagram_type": "flowchart",
+    "input_path": "tests/cases/edge-labels.mmd",
+    "input_sha256": "3613acd24a90964443b1f15d67d501074913e62c6b607b22170bcfb24d41a5da",
+    "repetition": 2,
+    "command": [
+      "bun",
+      "/private/tmp/llmaid-corpus-stage-02-beautiful-mermaid/render.ts",
+      "/private/tmp/llmaid-corpus-stage-02-beautiful-mermaid/inputs/flow-edge-labels.mmd"
+    ],
+    "cwd": "/private/tmp/llmaid-corpus-02-beautiful-mermaid",
+    "exit_code": 0,
+    "signal": null,
+    "elapsed_ms": 133.295,
+    "stdout_utf8": "┌───┐            ┌───┐\n│   │            │   │\n│ A │  ├◄┄scany┄►┤ B │\n│   │            │   │\n└─┬─┘            └─┬─┘\n  │                ┃  \n  │                ┃  \n  │                ┃  \n  │                ┃  \n  │                ┃  \n  │              ┌───┐\n  │              │   │\n  └────emit─────►┤ C │\n                 │   │\n                 └───┘",
+    "stderr_utf8": "",
+    "repeated_bytes_stable": true
+  },
+  {
+    "case_id": "flow-scanner",
+    "diagram_type": "flowchart",
+    "input_path": "tests/cases/scanner-quoted-entities.mmd",
+    "input_sha256": "25cf191b87381f5ccfb6ee43396ffae209673638e52064ccadfd16ada0ccefed",
+    "repetition": 1,
+    "command": [
+      "bun",
+      "/private/tmp/llmaid-corpus-stage-02-beautiful-mermaid/render.ts",
+      "/private/tmp/llmaid-corpus-stage-02-beautiful-mermaid/inputs/flow-scanner.mmd"
+    ],
+    "cwd": "/private/tmp/llmaid-corpus-02-beautiful-mermaid",
+    "exit_code": 1,
+    "signal": null,
+    "elapsed_ms": 131.114,
+    "stdout_utf8": "",
+    "stderr_utf8": "41 | // ============================================================================\n42 | \n43 | function parseFlowchart(lines: string[]): MermaidGraph {\n44 |   const headerMatch = lines[0]!.match(/^(?:graph|flowchart)\\s+(TD|TB|LR|BT|RL)\\s*$/i)\n45 |   if (!headerMatch) {\n46 |     throw new Error(`Invalid mermaid header: \"${lines[0]}\". Expected \"graph TD\", \"flowchart LR\", \"stateDiagram-v2\", etc.`)\n                   ^\nerror: Invalid mermaid header: \"flowchart LR; A[\"cache[key]; AT&amp;T %% literal\"] --> B(\"call(foo); #x41;\"); C[AT&amp;T #quot;] --> D[#35;] %% trailing comment; E[ignored]\". Expected \"graph TD\", \"flowchart LR\", \"stateDiagram-v2\", etc.\n      at parseFlowchart (/private/tmp/llmaid-corpus-02-beautiful-mermaid/src/parser.ts:46:15)\n      at renderMermaidASCII (/private/tmp/llmaid-corpus-02-beautiful-mermaid/src/ascii/index.ts:139:22)\n      at /private/tmp/llmaid-corpus-stage-02-beautiful-mermaid/render.ts:11:22\n      at loadAndEvaluateModule (2:1)\n\nBun v1.3.11 (macOS arm64)\n",
+    "repeated_bytes_stable": true
+  },
+  {
+    "case_id": "flow-scanner",
+    "diagram_type": "flowchart",
+    "input_path": "tests/cases/scanner-quoted-entities.mmd",
+    "input_sha256": "25cf191b87381f5ccfb6ee43396ffae209673638e52064ccadfd16ada0ccefed",
+    "repetition": 2,
+    "command": [
+      "bun",
+      "/private/tmp/llmaid-corpus-stage-02-beautiful-mermaid/render.ts",
+      "/private/tmp/llmaid-corpus-stage-02-beautiful-mermaid/inputs/flow-scanner.mmd"
+    ],
+    "cwd": "/private/tmp/llmaid-corpus-02-beautiful-mermaid",
+    "exit_code": 1,
+    "signal": null,
+    "elapsed_ms": 129.29,
+    "stdout_utf8": "",
+    "stderr_utf8": "41 | // ============================================================================\n42 | \n43 | function parseFlowchart(lines: string[]): MermaidGraph {\n44 |   const headerMatch = lines[0]!.match(/^(?:graph|flowchart)\\s+(TD|TB|LR|BT|RL)\\s*$/i)\n45 |   if (!headerMatch) {\n46 |     throw new Error(`Invalid mermaid header: \"${lines[0]}\". Expected \"graph TD\", \"flowchart LR\", \"stateDiagram-v2\", etc.`)\n                   ^\nerror: Invalid mermaid header: \"flowchart LR; A[\"cache[key]; AT&amp;T %% literal\"] --> B(\"call(foo); #x41;\"); C[AT&amp;T #quot;] --> D[#35;] %% trailing comment; E[ignored]\". Expected \"graph TD\", \"flowchart LR\", \"stateDiagram-v2\", etc.\n      at parseFlowchart (/private/tmp/llmaid-corpus-02-beautiful-mermaid/src/parser.ts:46:15)\n      at renderMermaidASCII (/private/tmp/llmaid-corpus-02-beautiful-mermaid/src/ascii/index.ts:139:22)\n      at /private/tmp/llmaid-corpus-stage-02-beautiful-mermaid/render.ts:11:22\n      at loadAndEvaluateModule (2:1)\n\nBun v1.3.11 (macOS arm64)\n",
+    "repeated_bytes_stable": true
+  },
+  {
+    "case_id": "flow-subgraph-endpoints",
+    "diagram_type": "flowchart",
+    "input_path": "tests/cases/subgraph-endpoints.mmd",
+    "input_sha256": "808fd29696e0505e9002e8abaa1354cba55e9235f823adb1464bb0131a8b0651",
+    "repetition": 1,
+    "command": [
+      "bun",
+      "/private/tmp/llmaid-corpus-stage-02-beautiful-mermaid/render.ts",
+      "/private/tmp/llmaid-corpus-stage-02-beautiful-mermaid/inputs/flow-subgraph-endpoints.mmd"
+    ],
+    "cwd": "/private/tmp/llmaid-corpus-02-beautiful-mermaid",
+    "exit_code": 0,
+    "signal": null,
+    "elapsed_ms": 135.016,
+    "stdout_utf8": "           ┌─────────────────────────────────┐\n           │            Platform             │\n           │                                 │\n           │                                 │\n           │ ┌─────────────────────────────┐ │\n           │ │           Workers           │ │\n           │ │                             │ │\n           │ │                             │ │\n┌────────┐ │ │ ┌─────────┐     ┌─────────┐ │ │\n│        │ │ │ │         │     │         │ │ │\n│ Source │ │ │ │  Build  │  ┌─►│ Publish │ │ │\n│        │ │ │ │         │  │  │         │ │ │\n└────┬───┘ │ │ └────┬────┘  │  └─────────┘ │ │\n     │     │ │      │       │              │ │\n     │     │ │      │       │              │ │\n     │     │ │      ├───────┤              │ │\n     │     │ │      │       │              │ │\n     │     │ │      │       │              │ │\n     │     │ │ ┌────┴────┐  │  ┌─────────┐ │ │\n     │     │ │ │         │  │  │         │ │ │\n     └─────┼─┼►│ workers │  └─►│  Verify │ │ │\n           │ │ │         │     │         │ │ │\n           │ │ └─────────┘     └─────────┘ │ │\n           │ │                             │ │\n           │ └─────────────────────────────┘ │\n           │                                 │\n           └─────────────────────────────────┘",
+    "stderr_utf8": "",
+    "repeated_bytes_stable": true
+  },
+  {
+    "case_id": "flow-subgraph-endpoints",
+    "diagram_type": "flowchart",
+    "input_path": "tests/cases/subgraph-endpoints.mmd",
+    "input_sha256": "808fd29696e0505e9002e8abaa1354cba55e9235f823adb1464bb0131a8b0651",
+    "repetition": 2,
+    "command": [
+      "bun",
+      "/private/tmp/llmaid-corpus-stage-02-beautiful-mermaid/render.ts",
+      "/private/tmp/llmaid-corpus-stage-02-beautiful-mermaid/inputs/flow-subgraph-endpoints.mmd"
+    ],
+    "cwd": "/private/tmp/llmaid-corpus-02-beautiful-mermaid",
+    "exit_code": 0,
+    "signal": null,
+    "elapsed_ms": 134.045,
+    "stdout_utf8": "           ┌─────────────────────────────────┐\n           │            Platform             │\n           │                                 │\n           │                                 │\n           │ ┌─────────────────────────────┐ │\n           │ │           Workers           │ │\n           │ │                             │ │\n           │ │                             │ │\n┌────────┐ │ │ ┌─────────┐     ┌─────────┐ │ │\n│        │ │ │ │         │     │         │ │ │\n│ Source │ │ │ │  Build  │  ┌─►│ Publish │ │ │\n│        │ │ │ │         │  │  │         │ │ │\n└────┬───┘ │ │ └────┬────┘  │  └─────────┘ │ │\n     │     │ │      │       │              │ │\n     │     │ │      │       │              │ │\n     │     │ │      ├───────┤              │ │\n     │     │ │      │       │              │ │\n     │     │ │      │       │              │ │\n     │     │ │ ┌────┴────┐  │  ┌─────────┐ │ │\n     │     │ │ │         │  │  │         │ │ │\n     └─────┼─┼►│ workers │  └─►│  Verify │ │ │\n           │ │ │         │     │         │ │ │\n           │ │ └─────────┘     └─────────┘ │ │\n           │ │                             │ │\n           │ └─────────────────────────────┘ │\n           │                                 │\n           └─────────────────────────────────┘",
+    "stderr_utf8": "",
+    "repeated_bytes_stable": true
+  },
+  {
+    "case_id": "flow-terminal-decorations",
+    "diagram_type": "flowchart",
+    "input_path": "tests/cases/flow-endpoints.mmd",
+    "input_sha256": "3bdfe8e8bfb0415de0aa4dca8c14c23dd7ec2b4bcf12b44b7ca1f6d18e22498b",
+    "repetition": 1,
+    "command": [
+      "bun",
+      "/private/tmp/llmaid-corpus-stage-02-beautiful-mermaid/render.ts",
+      "/private/tmp/llmaid-corpus-stage-02-beautiful-mermaid/inputs/flow-terminal-decorations.mmd"
+    ],
+    "cwd": "/private/tmp/llmaid-corpus-02-beautiful-mermaid",
+    "exit_code": 0,
+    "signal": null,
+    "elapsed_ms": 133.713,
+    "stdout_utf8": "┌───┐     ┌───┐\n│   │     │   │\n│ A │     │ D │\n│   │     │   │\n└───┘     └───┘\n            ▲  \n            │  \n            │  \n            │  \n            │  \n┌───┐       │  \n│   │       │  \n│ B │       │  \n│   │       │  \n└───┘       │  \n            │  \n            │  \n            │  \n            │  \n            │  \n┌───┐       │  \n│   │       │  \n│ C ◄───────┘  \n│   │          \n└───┘          ",
+    "stderr_utf8": "",
+    "repeated_bytes_stable": true
+  },
+  {
+    "case_id": "flow-terminal-decorations",
+    "diagram_type": "flowchart",
+    "input_path": "tests/cases/flow-endpoints.mmd",
+    "input_sha256": "3bdfe8e8bfb0415de0aa4dca8c14c23dd7ec2b4bcf12b44b7ca1f6d18e22498b",
+    "repetition": 2,
+    "command": [
+      "bun",
+      "/private/tmp/llmaid-corpus-stage-02-beautiful-mermaid/render.ts",
+      "/private/tmp/llmaid-corpus-stage-02-beautiful-mermaid/inputs/flow-terminal-decorations.mmd"
+    ],
+    "cwd": "/private/tmp/llmaid-corpus-02-beautiful-mermaid",
+    "exit_code": 0,
+    "signal": null,
+    "elapsed_ms": 133.322,
+    "stdout_utf8": "┌───┐     ┌───┐\n│   │     │   │\n│ A │     │ D │\n│   │     │   │\n└───┘     └───┘\n            ▲  \n            │  \n            │  \n            │  \n            │  \n┌───┐       │  \n│   │       │  \n│ B │       │  \n│   │       │  \n└───┘       │  \n            │  \n            │  \n            │  \n            │  \n            │  \n┌───┐       │  \n│   │       │  \n│ C ◄───────┘  \n│   │          \n└───┘          ",
+    "stderr_utf8": "",
+    "repeated_bytes_stable": true
+  },
+  {
+    "case_id": "flow-crossing-order",
+    "diagram_type": "flowchart",
+    "input_path": "tests/cases/crossing-best-candidate.mmd",
+    "input_sha256": "1aca6551cf19a45804c7a3c73dae25a5b21eb3a1668c785d5d9abb54d8904dc2",
+    "repetition": 1,
+    "command": [
+      "bun",
+      "/private/tmp/llmaid-corpus-stage-02-beautiful-mermaid/render.ts",
+      "/private/tmp/llmaid-corpus-stage-02-beautiful-mermaid/inputs/flow-crossing-order.mmd"
+    ],
+    "cwd": "/private/tmp/llmaid-corpus-02-beautiful-mermaid",
+    "exit_code": 0,
+    "signal": null,
+    "elapsed_ms": 135.073,
+    "stdout_utf8": "┌───┐     ┌───┐     ┌───┐\n│   │     │   │     │   │\n│ A ├────►│ E │     │ D │\n│   │     │   │     │   │\n└─┬─┘     └───┘     └───┘\n  │                   ▲  \n  │                   │  \n  └────┐              │  \n       │              │  \n       │              │  \n┌───┐  │  ┌───┐       │  \n│   │  │  │   │       │  \n│ B │  └─►│ F │       │  \n│   │     │   │       │  \n└─┬─┘     └───┘       │  \n  │                   │  \n  │                   │  \n  │                   │  \n  │                   │  \n  │                   │  \n  │       ┌───┐       │  \n  │       │   │       │  \n  └──────►│ C ├───────┘  \n          │   │          \n          └───┘          ",
+    "stderr_utf8": "",
+    "repeated_bytes_stable": true
+  },
+  {
+    "case_id": "flow-crossing-order",
+    "diagram_type": "flowchart",
+    "input_path": "tests/cases/crossing-best-candidate.mmd",
+    "input_sha256": "1aca6551cf19a45804c7a3c73dae25a5b21eb3a1668c785d5d9abb54d8904dc2",
+    "repetition": 2,
+    "command": [
+      "bun",
+      "/private/tmp/llmaid-corpus-stage-02-beautiful-mermaid/render.ts",
+      "/private/tmp/llmaid-corpus-stage-02-beautiful-mermaid/inputs/flow-crossing-order.mmd"
+    ],
+    "cwd": "/private/tmp/llmaid-corpus-02-beautiful-mermaid",
+    "exit_code": 0,
+    "signal": null,
+    "elapsed_ms": 138.453,
+    "stdout_utf8": "┌───┐     ┌───┐     ┌───┐\n│   │     │   │     │   │\n│ A ├────►│ E │     │ D │\n│   │     │   │     │   │\n└─┬─┘     └───┘     └───┘\n  │                   ▲  \n  │                   │  \n  └────┐              │  \n       │              │  \n       │              │  \n┌───┐  │  ┌───┐       │  \n│   │  │  │   │       │  \n│ B │  └─►│ F │       │  \n│   │     │   │       │  \n└─┬─┘     └───┘       │  \n  │                   │  \n  │                   │  \n  │                   │  \n  │                   │  \n  │                   │  \n  │       ┌───┐       │  \n  │       │   │       │  \n  └──────►│ C ├───────┘  \n          │   │          \n          └───┘          ",
+    "stderr_utf8": "",
+    "repeated_bytes_stable": true
+  },
+  {
+    "case_id": "sequence-core",
+    "diagram_type": "sequence",
+    "input_path": "tests/cases/sequence-core.mmd",
+    "input_sha256": "8475b5728b04bedfee67afc15bb21c4db095630bb2f02042f6b66a0c873679d4",
+    "repetition": 1,
+    "command": [
+      "bun",
+      "/private/tmp/llmaid-corpus-stage-02-beautiful-mermaid/render.ts",
+      "/private/tmp/llmaid-corpus-stage-02-beautiful-mermaid/inputs/sequence-core.mmd"
+    ],
+    "cwd": "/private/tmp/llmaid-corpus-02-beautiful-mermaid",
+    "exit_code": 0,
+    "signal": null,
+    "elapsed_ms": 135.731,
+    "stdout_utf8": "┌────────┐   ┌─────────────────┐   \n│ Client │   │ Application API │   \n└────┬───┘   └────────┬────────┘   \n     │                │            \n     │    request     │            \n     │────────────────▶            \n     │                │            \n     │   response     │            \n     ◀╌╌╌╌╌╌╌╌╌╌╌╌╌╌╌╌│            \n     │                │            \n┌────┴───┐   ┌────────┴────────┐   \n│ Client │   │ Application API │   \n└────────┘   └─────────────────┘   ",
+    "stderr_utf8": "",
+    "repeated_bytes_stable": true
+  },
+  {
+    "case_id": "sequence-core",
+    "diagram_type": "sequence",
+    "input_path": "tests/cases/sequence-core.mmd",
+    "input_sha256": "8475b5728b04bedfee67afc15bb21c4db095630bb2f02042f6b66a0c873679d4",
+    "repetition": 2,
+    "command": [
+      "bun",
+      "/private/tmp/llmaid-corpus-stage-02-beautiful-mermaid/render.ts",
+      "/private/tmp/llmaid-corpus-stage-02-beautiful-mermaid/inputs/sequence-core.mmd"
+    ],
+    "cwd": "/private/tmp/llmaid-corpus-02-beautiful-mermaid",
+    "exit_code": 0,
+    "signal": null,
+    "elapsed_ms": 133.461,
+    "stdout_utf8": "┌────────┐   ┌─────────────────┐   \n│ Client │   │ Application API │   \n└────┬───┘   └────────┬────────┘   \n     │                │            \n     │    request     │            \n     │────────────────▶            \n     │                │            \n     │   response     │            \n     ◀╌╌╌╌╌╌╌╌╌╌╌╌╌╌╌╌│            \n     │                │            \n┌────┴───┐   ┌────────┴────────┐   \n│ Client │   │ Application API │   \n└────────┘   └─────────────────┘   ",
+    "stderr_utf8": "",
+    "repeated_bytes_stable": true
+  },
+  {
+    "case_id": "sequence-compat",
+    "diagram_type": "sequence",
+    "input_path": "tests/cases/sequence-compat.mmd",
+    "input_sha256": "db6f99f80d58b6a47662f160ffa7fe8da8444019a4d12f1246eb11f13161f60b",
+    "repetition": 1,
+    "command": [
+      "bun",
+      "/private/tmp/llmaid-corpus-stage-02-beautiful-mermaid/render.ts",
+      "/private/tmp/llmaid-corpus-stage-02-beautiful-mermaid/inputs/sequence-compat.mmd"
+    ],
+    "cwd": "/private/tmp/llmaid-corpus-02-beautiful-mermaid",
+    "exit_code": 0,
+    "signal": null,
+    "elapsed_ms": 132.601,
+    "stdout_utf8": "┌────────┐         ┌─────┐  ┌────────┐  ┌──────────┐   ┌───────┐   \n│ Client │         │ API │  │ Worker │  │ Client<< │   │ API<< │   \n└────┬───┘         └──┬──┘  └────┬───┘  └─────┬────┘   └───┬───┘   \n     │                │          │            │            │       \n     │     call       │          │            │            │       \n     │────────────────▶          │            │            │       \n     │                │          │            │            │       \n     │                │  work    │            │            │       \n     │                │──────────▶            │            │       \n     │                │          │            │            │       \n     │                │  done    │            │            │       \n     │                ◀╌╌╌╌╌╌╌╌╌╌│            │            │       \n     │                │          │            │            │       \n     │     reply      │          │            │            │       \n     ◀╌╌╌╌╌╌╌╌╌╌╌╌╌╌╌╌│          │            │            │       \n     │                │          │            │            │       \n     ├───┐            │          │            │            │       \n     │   │ self call  │          │            │            │       \n     ◀───┘            │          │            │            │       \n     │                │          │            │            │       \n     │     fire       │          │            │            │       \n     │────────────────▷          │            │            │       \n     │                │          │            │            │       \n     │     trace      │          │            │            │       \n     ◁╌╌╌╌╌╌╌╌╌╌╌╌╌╌╌╌│          │            │            │       \n     │                │          │            │            │       \n     │     stop       │          │            │            │       \n     │────────────────▶          │            │            │       \n     │                │          │            │            │       \n     │  dashed stop   │          │            │            │       \n     ◀╌╌╌╌╌╌╌╌╌╌╌╌╌╌╌╌│          │            │            │       \n     │                │          │            │            │       \n     │     open       │          │            │            │       \n     │────────────────▷          │            │            │       \n     │                │          │            │            │       \n     │  dashed open   │          │            │            │       \n     ◁╌╌╌╌╌╌╌╌╌╌╌╌╌╌╌╌│          │            │            │       \n     │                │          │            │            │       \n     │                │        duplex         │            │       \n     │                ◀───────────────────────│            │       \n     │                │          │            │            │       \n     │                │   dashed duplex       │            │       \n     ◀╌╌╌╌╌╌╌╌╌╌╌╌╌╌╌╌╌╌╌╌╌╌╌╌╌╌╌╌╌╌╌╌╌╌╌╌╌╌╌╌╌╌╌╌╌╌╌╌╌╌╌╌╌│       \n     │                │          │            │            │       \n     │    resume      │          │            │            │       \n     │────────────────▷          │            │            │       \n     │                │          │            │            │       \n     │    finish      │          │            │            │       \n     ◁╌╌╌╌╌╌╌╌╌╌╌╌╌╌╌╌│          │            │            │       \n     │                │          │            │            │       \n┌────┴───┐         ┌──┴──┐  ┌────┴───┐  ┌─────┴────┐   ┌───┴───┐   \n│ Client │         │ API │  │ Worker │  │ Client<< │   │ API<< │   \n└────────┘         └─────┘  └────────┘  └──────────┘   └───────┘   ",
+    "stderr_utf8": "",
+    "repeated_bytes_stable": true
+  },
+  {
+    "case_id": "sequence-compat",
+    "diagram_type": "sequence",
+    "input_path": "tests/cases/sequence-compat.mmd",
+    "input_sha256": "db6f99f80d58b6a47662f160ffa7fe8da8444019a4d12f1246eb11f13161f60b",
+    "repetition": 2,
+    "command": [
+      "bun",
+      "/private/tmp/llmaid-corpus-stage-02-beautiful-mermaid/render.ts",
+      "/private/tmp/llmaid-corpus-stage-02-beautiful-mermaid/inputs/sequence-compat.mmd"
+    ],
+    "cwd": "/private/tmp/llmaid-corpus-02-beautiful-mermaid",
+    "exit_code": 0,
+    "signal": null,
+    "elapsed_ms": 131.658,
+    "stdout_utf8": "┌────────┐         ┌─────┐  ┌────────┐  ┌──────────┐   ┌───────┐   \n│ Client │         │ API │  │ Worker │  │ Client<< │   │ API<< │   \n└────┬───┘         └──┬──┘  └────┬───┘  └─────┬────┘   └───┬───┘   \n     │                │          │            │            │       \n     │     call       │          │            │            │       \n     │────────────────▶          │            │            │       \n     │                │          │            │            │       \n     │                │  work    │            │            │       \n     │                │──────────▶            │            │       \n     │                │          │            │            │       \n     │                │  done    │            │            │       \n     │                ◀╌╌╌╌╌╌╌╌╌╌│            │            │       \n     │                │          │            │            │       \n     │     reply      │          │            │            │       \n     ◀╌╌╌╌╌╌╌╌╌╌╌╌╌╌╌╌│          │            │            │       \n     │                │          │            │            │       \n     ├───┐            │          │            │            │       \n     │   │ self call  │          │            │            │       \n     ◀───┘            │          │            │            │       \n     │                │          │            │            │       \n     │     fire       │          │            │            │       \n     │────────────────▷          │            │            │       \n     │                │          │            │            │       \n     │     trace      │          │            │            │       \n     ◁╌╌╌╌╌╌╌╌╌╌╌╌╌╌╌╌│          │            │            │       \n     │                │          │            │            │       \n     │     stop       │          │            │            │       \n     │────────────────▶          │            │            │       \n     │                │          │            │            │       \n     │  dashed stop   │          │            │            │       \n     ◀╌╌╌╌╌╌╌╌╌╌╌╌╌╌╌╌│          │            │            │       \n     │                │          │            │            │       \n     │     open       │          │            │            │       \n     │────────────────▷          │            │            │       \n     │                │          │            │            │       \n     │  dashed open   │          │            │            │       \n     ◁╌╌╌╌╌╌╌╌╌╌╌╌╌╌╌╌│          │            │            │       \n     │                │          │            │            │       \n     │                │        duplex         │            │       \n     │                ◀───────────────────────│            │       \n     │                │          │            │            │       \n     │                │   dashed duplex       │            │       \n     ◀╌╌╌╌╌╌╌╌╌╌╌╌╌╌╌╌╌╌╌╌╌╌╌╌╌╌╌╌╌╌╌╌╌╌╌╌╌╌╌╌╌╌╌╌╌╌╌╌╌╌╌╌╌│       \n     │                │          │            │            │       \n     │    resume      │          │            │            │       \n     │────────────────▷          │            │            │       \n     │                │          │            │            │       \n     │    finish      │          │            │            │       \n     ◁╌╌╌╌╌╌╌╌╌╌╌╌╌╌╌╌│          │            │            │       \n     │                │          │            │            │       \n┌────┴───┐         ┌──┴──┐  ┌────┴───┐  ┌─────┴────┐   ┌───┴───┐   \n│ Client │         │ API │  │ Worker │  │ Client<< │   │ API<< │   \n└────────┘         └─────┘  └────────┘  └──────────┘   └───────┘   ",
+    "stderr_utf8": "",
+    "repeated_bytes_stable": true
+  },
+  {
+    "case_id": "sequence-controls",
+    "diagram_type": "sequence",
+    "input_path": "tests/cases/sequence-blocks.mmd",
+    "input_sha256": "66eddfb4d3bcf328263e998e005b1de51d2a4a4e30fc01e864e2c68fbb2233a2",
+    "repetition": 1,
+    "command": [
+      "bun",
+      "/private/tmp/llmaid-corpus-stage-02-beautiful-mermaid/render.ts",
+      "/private/tmp/llmaid-corpus-stage-02-beautiful-mermaid/inputs/sequence-controls.mmd"
+    ],
+    "cwd": "/private/tmp/llmaid-corpus-02-beautiful-mermaid",
+    "exit_code": 0,
+    "signal": null,
+    "elapsed_ms": 132.128,
+    "stdout_utf8": "┌────────┐     ┌─────┐   \n│ Client │     │ API │   \n└────┬───┘     └──┬──┘   \n     │            │      \n ┌loop [Retry request]┐  \n │   │            │   │  \n │   │  request   │   │  \n │   │────────────▶   │  \n │   │            │   │  \n │alt [accepted]──────│  \n │   │            │   │  \n │   │  success   │   │  \n │   ◀╌╌╌╌╌╌╌╌╌╌╌╌│   │  \n │   │            │   │  \n │opt [retryable]─────│  \n │   │            │   │  \n │[rejected]╌╌╌╌╌╌╌╌╌╌│  \n │   │            │   │  \n │   │   retry    │   │  \n │   ◀╌╌╌╌╌╌╌╌╌╌╌╌│   │  \n │   │            │   │  \n │────────────────────│  \n │   │            │   │  \n │────────────────────│  \n │   │            │   │  \n └────────────────────┘  \n     │            │      \n┌────┴───┐     ┌──┴──┐   \n│ Client │     │ API │   \n└────────┘     └─────┘   ",
+    "stderr_utf8": "",
+    "repeated_bytes_stable": true
+  },
+  {
+    "case_id": "sequence-controls",
+    "diagram_type": "sequence",
+    "input_path": "tests/cases/sequence-blocks.mmd",
+    "input_sha256": "66eddfb4d3bcf328263e998e005b1de51d2a4a4e30fc01e864e2c68fbb2233a2",
+    "repetition": 2,
+    "command": [
+      "bun",
+      "/private/tmp/llmaid-corpus-stage-02-beautiful-mermaid/render.ts",
+      "/private/tmp/llmaid-corpus-stage-02-beautiful-mermaid/inputs/sequence-controls.mmd"
+    ],
+    "cwd": "/private/tmp/llmaid-corpus-02-beautiful-mermaid",
+    "exit_code": 0,
+    "signal": null,
+    "elapsed_ms": 132.293,
+    "stdout_utf8": "┌────────┐     ┌─────┐   \n│ Client │     │ API │   \n└────┬───┘     └──┬──┘   \n     │            │      \n ┌loop [Retry request]┐  \n │   │            │   │  \n │   │  request   │   │  \n │   │────────────▶   │  \n │   │            │   │  \n │alt [accepted]──────│  \n │   │            │   │  \n │   │  success   │   │  \n │   ◀╌╌╌╌╌╌╌╌╌╌╌╌│   │  \n │   │            │   │  \n │opt [retryable]─────│  \n │   │            │   │  \n │[rejected]╌╌╌╌╌╌╌╌╌╌│  \n │   │            │   │  \n │   │   retry    │   │  \n │   ◀╌╌╌╌╌╌╌╌╌╌╌╌│   │  \n │   │            │   │  \n │────────────────────│  \n │   │            │   │  \n │────────────────────│  \n │   │            │   │  \n └────────────────────┘  \n     │            │      \n┌────┴───┐     ┌──┴──┐   \n│ Client │     │ API │   \n└────────┘     └─────┘   ",
+    "stderr_utf8": "",
+    "repeated_bytes_stable": true
+  },
+  {
+    "case_id": "state-core",
+    "diagram_type": "state",
+    "input_path": "tests/cases/state-basic.mmd",
+    "input_sha256": "83c26aaf540b628cd17d48264c8f54c9c2b1a88b974b252f906b158c4751527a",
+    "repetition": 1,
+    "command": [
+      "bun",
+      "/private/tmp/llmaid-corpus-stage-02-beautiful-mermaid/render.ts",
+      "/private/tmp/llmaid-corpus-stage-02-beautiful-mermaid/inputs/state-core.mmd"
+    ],
+    "cwd": "/private/tmp/llmaid-corpus-02-beautiful-mermaid",
+    "exit_code": 0,
+    "signal": null,
+    "elapsed_ms": 139.173,
+    "stdout_utf8": "╭─────────────────────╮                  ╭────────────╮          ╔═══╗\n│                     │                  │            │          ║   ║\n│ Waiting for request ├requestereceived─►┤ Processing ├complete─►║   ║\n│                     │                  │            │          ║   ║\n╰─────────────────────╯                  ╰────────────╯          ╚═══╝\n           ▲                                                          \n           │                                                          \n           │                                                          \n           │                                                          \n           │                                                          \n●─────────────────────●                                               \n│                     │                                               \n●─────────────────────●                                               ",
+    "stderr_utf8": "",
+    "repeated_bytes_stable": true
+  },
+  {
+    "case_id": "state-core",
+    "diagram_type": "state",
+    "input_path": "tests/cases/state-basic.mmd",
+    "input_sha256": "83c26aaf540b628cd17d48264c8f54c9c2b1a88b974b252f906b158c4751527a",
+    "repetition": 2,
+    "command": [
+      "bun",
+      "/private/tmp/llmaid-corpus-stage-02-beautiful-mermaid/render.ts",
+      "/private/tmp/llmaid-corpus-stage-02-beautiful-mermaid/inputs/state-core.mmd"
+    ],
+    "cwd": "/private/tmp/llmaid-corpus-02-beautiful-mermaid",
+    "exit_code": 0,
+    "signal": null,
+    "elapsed_ms": 132.707,
+    "stdout_utf8": "╭─────────────────────╮                  ╭────────────╮          ╔═══╗\n│                     │                  │            │          ║   ║\n│ Waiting for request ├requestereceived─►┤ Processing ├complete─►║   ║\n│                     │                  │            │          ║   ║\n╰─────────────────────╯                  ╰────────────╯          ╚═══╝\n           ▲                                                          \n           │                                                          \n           │                                                          \n           │                                                          \n           │                                                          \n●─────────────────────●                                               \n│                     │                                               \n●─────────────────────●                                               ",
+    "stderr_utf8": "",
+    "repeated_bytes_stable": true
+  },
+  {
+    "case_id": "class-relations",
+    "diagram_type": "class",
+    "input_path": "tests/cases/class-relations.mmd",
+    "input_sha256": "f87a25dceb8930987b5f7243119b4ccf8609542a058829118f745d83c2fac181",
+    "repetition": 1,
+    "command": [
+      "bun",
+      "/private/tmp/llmaid-corpus-stage-02-beautiful-mermaid/render.ts",
+      "/private/tmp/llmaid-corpus-stage-02-beautiful-mermaid/inputs/class-relations.mmd"
+    ],
+    "cwd": "/private/tmp/llmaid-corpus-02-beautiful-mermaid",
+    "exit_code": 0,
+    "signal": null,
+    "elapsed_ms": 129.604,
+    "stdout_utf8": "┌──────┐    ┌──────────┐    \n│ Base │    │ Contract │    \n└──────┘    └──────────┘    \n    △             △         \n inherits         ┊         \n     │            ┊         \n┌─────────┐       ┊         \n│ Service │       ┊         \n└─────────┘       ┊         \n     ◆            ┊         \n   o┌ implements ╌┘         \n    ┊│                      \n┌───┊────┐                  \n│ Wo┊ker │                  \n└───┊────┘                  \n    ┊┊                      \n  ca┊ls                     \n    ┊                       \n┌──────┐                    \n│ Port │                    \n└──────┘                    \n                            \n                            ",
+    "stderr_utf8": "",
+    "repeated_bytes_stable": true
+  },
+  {
+    "case_id": "class-relations",
+    "diagram_type": "class",
+    "input_path": "tests/cases/class-relations.mmd",
+    "input_sha256": "f87a25dceb8930987b5f7243119b4ccf8609542a058829118f745d83c2fac181",
+    "repetition": 2,
+    "command": [
+      "bun",
+      "/private/tmp/llmaid-corpus-stage-02-beautiful-mermaid/render.ts",
+      "/private/tmp/llmaid-corpus-stage-02-beautiful-mermaid/inputs/class-relations.mmd"
+    ],
+    "cwd": "/private/tmp/llmaid-corpus-02-beautiful-mermaid",
+    "exit_code": 0,
+    "signal": null,
+    "elapsed_ms": 132.548,
+    "stdout_utf8": "┌──────┐    ┌──────────┐    \n│ Base │    │ Contract │    \n└──────┘    └──────────┘    \n    △             △         \n inherits         ┊         \n     │            ┊         \n┌─────────┐       ┊         \n│ Service │       ┊         \n└─────────┘       ┊         \n     ◆            ┊         \n   o┌ implements ╌┘         \n    ┊│                      \n┌───┊────┐                  \n│ Wo┊ker │                  \n└───┊────┘                  \n    ┊┊                      \n  ca┊ls                     \n    ┊                       \n┌──────┐                    \n│ Port │                    \n└──────┘                    \n                            \n                            ",
+    "stderr_utf8": "",
+    "repeated_bytes_stable": true
+  },
+  {
+    "case_id": "er-cardinalities",
+    "diagram_type": "er",
+    "input_path": "tests/cases/er-cardinalities.mmd",
+    "input_sha256": "ea438a57d6716760bbc21c6d39da730a6facc2007cf7f8dfb9f24bf117c939ec",
+    "repetition": 1,
+    "command": [
+      "bun",
+      "/private/tmp/llmaid-corpus-stage-02-beautiful-mermaid/render.ts",
+      "/private/tmp/llmaid-corpus-stage-02-beautiful-mermaid/inputs/er-cardinalities.mmd"
+    ],
+    "cwd": "/private/tmp/llmaid-corpus-02-beautiful-mermaid",
+    "exit_code": 0,
+    "signal": null,
+    "elapsed_ms": 130.191,
+    "stdout_utf8": "┌───┐      ┌───┐        \n│ A ││────││ B │        \n└───┘exactl└───┘        \n            ○│          \n  ──────────── optional \n  │          │          \n ○│          │          \n┌───┐                   \n│ C │                   \n└───┘                   \n                        \n                        \n                        \n                        \n                        \n                        \n┌───┐      ┌───┐        \n│ D │╢────╟│ E │        \n└───┘at lea└───┘        \n                        \n                        ",
+    "stderr_utf8": "",
+    "repeated_bytes_stable": true
+  },
+  {
+    "case_id": "er-cardinalities",
+    "diagram_type": "er",
+    "input_path": "tests/cases/er-cardinalities.mmd",
+    "input_sha256": "ea438a57d6716760bbc21c6d39da730a6facc2007cf7f8dfb9f24bf117c939ec",
+    "repetition": 2,
+    "command": [
+      "bun",
+      "/private/tmp/llmaid-corpus-stage-02-beautiful-mermaid/render.ts",
+      "/private/tmp/llmaid-corpus-stage-02-beautiful-mermaid/inputs/er-cardinalities.mmd"
+    ],
+    "cwd": "/private/tmp/llmaid-corpus-02-beautiful-mermaid",
+    "exit_code": 0,
+    "signal": null,
+    "elapsed_ms": 130.183,
+    "stdout_utf8": "┌───┐      ┌───┐        \n│ A ││────││ B │        \n└───┘exactl└───┘        \n            ○│          \n  ──────────── optional \n  │          │          \n ○│          │          \n┌───┐                   \n│ C │                   \n└───┘                   \n                        \n                        \n                        \n                        \n                        \n                        \n┌───┐      ┌───┐        \n│ D │╢────╟│ E │        \n└───┘at lea└───┘        \n                        \n                        ",
+    "stderr_utf8": "",
+    "repeated_bytes_stable": true
+  },
+  {
+    "case_id": "mindmap-balanced",
+    "diagram_type": "mindmap",
+    "input_path": "tests/cases/mindmap-balanced.mmd",
+    "input_sha256": "144850835ec2a2a13bf14aa0df5cf0ed5610ec6361c28ca10ce7c0f4a8fff183",
+    "repetition": 1,
+    "command": [
+      "bun",
+      "/private/tmp/llmaid-corpus-stage-02-beautiful-mermaid/render.ts",
+      "/private/tmp/llmaid-corpus-stage-02-beautiful-mermaid/inputs/mindmap-balanced.mmd"
+    ],
+    "cwd": "/private/tmp/llmaid-corpus-02-beautiful-mermaid",
+    "exit_code": 1,
+    "signal": null,
+    "elapsed_ms": 128.163,
+    "stdout_utf8": "",
+    "stderr_utf8": "41 | // ============================================================================\n42 | \n43 | function parseFlowchart(lines: string[]): MermaidGraph {\n44 |   const headerMatch = lines[0]!.match(/^(?:graph|flowchart)\\s+(TD|TB|LR|BT|RL)\\s*$/i)\n45 |   if (!headerMatch) {\n46 |     throw new Error(`Invalid mermaid header: \"${lines[0]}\". Expected \"graph TD\", \"flowchart LR\", \"stateDiagram-v2\", etc.`)\n                   ^\nerror: Invalid mermaid header: \"mindmap\". Expected \"graph TD\", \"flowchart LR\", \"stateDiagram-v2\", etc.\n      at parseFlowchart (/private/tmp/llmaid-corpus-02-beautiful-mermaid/src/parser.ts:46:15)\n      at renderMermaidASCII (/private/tmp/llmaid-corpus-02-beautiful-mermaid/src/ascii/index.ts:139:22)\n      at /private/tmp/llmaid-corpus-stage-02-beautiful-mermaid/render.ts:11:22\n      at loadAndEvaluateModule (2:1)\n\nBun v1.3.11 (macOS arm64)\n",
+    "repeated_bytes_stable": true
+  },
+  {
+    "case_id": "mindmap-balanced",
+    "diagram_type": "mindmap",
+    "input_path": "tests/cases/mindmap-balanced.mmd",
+    "input_sha256": "144850835ec2a2a13bf14aa0df5cf0ed5610ec6361c28ca10ce7c0f4a8fff183",
+    "repetition": 2,
+    "command": [
+      "bun",
+      "/private/tmp/llmaid-corpus-stage-02-beautiful-mermaid/render.ts",
+      "/private/tmp/llmaid-corpus-stage-02-beautiful-mermaid/inputs/mindmap-balanced.mmd"
+    ],
+    "cwd": "/private/tmp/llmaid-corpus-02-beautiful-mermaid",
+    "exit_code": 1,
+    "signal": null,
+    "elapsed_ms": 127.586,
+    "stdout_utf8": "",
+    "stderr_utf8": "41 | // ============================================================================\n42 | \n43 | function parseFlowchart(lines: string[]): MermaidGraph {\n44 |   const headerMatch = lines[0]!.match(/^(?:graph|flowchart)\\s+(TD|TB|LR|BT|RL)\\s*$/i)\n45 |   if (!headerMatch) {\n46 |     throw new Error(`Invalid mermaid header: \"${lines[0]}\". Expected \"graph TD\", \"flowchart LR\", \"stateDiagram-v2\", etc.`)\n                   ^\nerror: Invalid mermaid header: \"mindmap\". Expected \"graph TD\", \"flowchart LR\", \"stateDiagram-v2\", etc.\n      at parseFlowchart (/private/tmp/llmaid-corpus-02-beautiful-mermaid/src/parser.ts:46:15)\n      at renderMermaidASCII (/private/tmp/llmaid-corpus-02-beautiful-mermaid/src/ascii/index.ts:139:22)\n      at /private/tmp/llmaid-corpus-stage-02-beautiful-mermaid/render.ts:11:22\n      at loadAndEvaluateModule (2:1)\n\nBun v1.3.11 (macOS arm64)\n",
+    "repeated_bytes_stable": true
+  },
+  {
+    "case_id": "timeline-sectioned",
+    "diagram_type": "timeline",
+    "input_path": "tests/cases/timeline-sectioned.mmd",
+    "input_sha256": "ff65029a6aa05f423d350a768739cf27f24f017c993c9e20c75ec00b27a44b2c",
+    "repetition": 1,
+    "command": [
+      "bun",
+      "/private/tmp/llmaid-corpus-stage-02-beautiful-mermaid/render.ts",
+      "/private/tmp/llmaid-corpus-stage-02-beautiful-mermaid/inputs/timeline-sectioned.mmd"
+    ],
+    "cwd": "/private/tmp/llmaid-corpus-02-beautiful-mermaid",
+    "exit_code": 1,
+    "signal": null,
+    "elapsed_ms": 134.436,
+    "stdout_utf8": "",
+    "stderr_utf8": "41 | // ============================================================================\n42 | \n43 | function parseFlowchart(lines: string[]): MermaidGraph {\n44 |   const headerMatch = lines[0]!.match(/^(?:graph|flowchart)\\s+(TD|TB|LR|BT|RL)\\s*$/i)\n45 |   if (!headerMatch) {\n46 |     throw new Error(`Invalid mermaid header: \"${lines[0]}\". Expected \"graph TD\", \"flowchart LR\", \"stateDiagram-v2\", etc.`)\n                   ^\nerror: Invalid mermaid header: \"timeline\". Expected \"graph TD\", \"flowchart LR\", \"stateDiagram-v2\", etc.\n      at parseFlowchart (/private/tmp/llmaid-corpus-02-beautiful-mermaid/src/parser.ts:46:15)\n      at renderMermaidASCII (/private/tmp/llmaid-corpus-02-beautiful-mermaid/src/ascii/index.ts:139:22)\n      at /private/tmp/llmaid-corpus-stage-02-beautiful-mermaid/render.ts:11:22\n      at loadAndEvaluateModule (2:1)\n\nBun v1.3.11 (macOS arm64)\n",
+    "repeated_bytes_stable": true
+  },
+  {
+    "case_id": "timeline-sectioned",
+    "diagram_type": "timeline",
+    "input_path": "tests/cases/timeline-sectioned.mmd",
+    "input_sha256": "ff65029a6aa05f423d350a768739cf27f24f017c993c9e20c75ec00b27a44b2c",
+    "repetition": 2,
+    "command": [
+      "bun",
+      "/private/tmp/llmaid-corpus-stage-02-beautiful-mermaid/render.ts",
+      "/private/tmp/llmaid-corpus-stage-02-beautiful-mermaid/inputs/timeline-sectioned.mmd"
+    ],
+    "cwd": "/private/tmp/llmaid-corpus-02-beautiful-mermaid",
+    "exit_code": 1,
+    "signal": null,
+    "elapsed_ms": 135.388,
+    "stdout_utf8": "",
+    "stderr_utf8": "41 | // ============================================================================\n42 | \n43 | function parseFlowchart(lines: string[]): MermaidGraph {\n44 |   const headerMatch = lines[0]!.match(/^(?:graph|flowchart)\\s+(TD|TB|LR|BT|RL)\\s*$/i)\n45 |   if (!headerMatch) {\n46 |     throw new Error(`Invalid mermaid header: \"${lines[0]}\". Expected \"graph TD\", \"flowchart LR\", \"stateDiagram-v2\", etc.`)\n                   ^\nerror: Invalid mermaid header: \"timeline\". Expected \"graph TD\", \"flowchart LR\", \"stateDiagram-v2\", etc.\n      at parseFlowchart (/private/tmp/llmaid-corpus-02-beautiful-mermaid/src/parser.ts:46:15)\n      at renderMermaidASCII (/private/tmp/llmaid-corpus-02-beautiful-mermaid/src/ascii/index.ts:139:22)\n      at /private/tmp/llmaid-corpus-stage-02-beautiful-mermaid/render.ts:11:22\n      at loadAndEvaluateModule (2:1)\n\nBun v1.3.11 (macOS arm64)\n",
+    "repeated_bytes_stable": true
+  }
+]

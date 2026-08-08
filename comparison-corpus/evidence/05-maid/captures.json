@@ -1,0 +1,198 @@
+[
+  {
+    "case_id": "flow-pipeline",
+    "input_path": "tests/cases/pipeline.mmd",
+    "command": [
+      "/Users/jb/.hermes/node/bin/node",
+      "/private/tmp/llmaid-corpus-05-maid/out/cli.js",
+      "/Users/jb/dev/llmaid/tests/cases/pipeline.mmd",
+      "--format",
+      "json"
+    ],
+    "exit_code": 0,
+    "stdout_utf8": "{\n  \"file\": \"/Users/jb/dev/llmaid/tests/cases/pipeline.mmd\",\n  \"valid\": true,\n  \"errorCount\": 0,\n  \"warningCount\": 0,\n  \"errors\": [],\n  \"warnings\": [],\n  \"diagramCount\": 1\n}\n",
+    "stderr_utf8": ""
+  },
+  {
+    "case_id": "flow-edge-labels",
+    "input_path": "tests/cases/edge-labels.mmd",
+    "command": [
+      "/Users/jb/.hermes/node/bin/node",
+      "/private/tmp/llmaid-corpus-05-maid/out/cli.js",
+      "/Users/jb/dev/llmaid/tests/cases/edge-labels.mmd",
+      "--format",
+      "json"
+    ],
+    "exit_code": 1,
+    "stdout_utf8": "{\n  \"file\": \"/Users/jb/dev/llmaid/tests/cases/edge-labels.mmd\",\n  \"valid\": false,\n  \"errorCount\": 1,\n  \"warningCount\": 0,\n  \"errors\": [\n    {\n      \"line\": 3,\n      \"column\": 8,\n      \"severity\": \"error\",\n      \"message\": \"Expecting token of type --> AngleOpen <-- but found --> 'retry' <--\",\n      \"length\": 5\n    }\n  ],\n  \"warnings\": [],\n  \"diagramCount\": 1\n}\n",
+    "stderr_utf8": ""
+  },
+  {
+    "case_id": "flow-scanner",
+    "input_path": "tests/cases/scanner-quoted-entities.mmd",
+    "command": [
+      "/Users/jb/.hermes/node/bin/node",
+      "/private/tmp/llmaid-corpus-05-maid/out/cli.js",
+      "/Users/jb/dev/llmaid/tests/cases/scanner-quoted-entities.mmd",
+      "--format",
+      "json"
+    ],
+    "exit_code": 1,
+    "stdout_utf8": "{\n  \"file\": \"/Users/jb/dev/llmaid/tests/cases/scanner-quoted-entities.mmd\",\n  \"valid\": false,\n  \"errorCount\": 1,\n  \"warningCount\": 0,\n  \"errors\": [\n    {\n      \"line\": 1,\n      \"column\": 13,\n      \"severity\": \"error\",\n      \"message\": \"Redundant input, expecting EOF but found: ;\",\n      \"length\": 1\n    }\n  ],\n  \"warnings\": [],\n  \"diagramCount\": 1\n}\n",
+    "stderr_utf8": ""
+  },
+  {
+    "case_id": "flow-subgraph-endpoints",
+    "input_path": "tests/cases/subgraph-endpoints.mmd",
+    "command": [
+      "/Users/jb/.hermes/node/bin/node",
+      "/private/tmp/llmaid-corpus-05-maid/out/cli.js",
+      "/Users/jb/dev/llmaid/tests/cases/subgraph-endpoints.mmd",
+      "--format",
+      "json"
+    ],
+    "exit_code": 0,
+    "stdout_utf8": "{\n  \"file\": \"/Users/jb/dev/llmaid/tests/cases/subgraph-endpoints.mmd\",\n  \"valid\": true,\n  \"errorCount\": 0,\n  \"warningCount\": 0,\n  \"errors\": [],\n  \"warnings\": [],\n  \"diagramCount\": 1\n}\n",
+    "stderr_utf8": ""
+  },
+  {
+    "case_id": "flow-terminal-decorations",
+    "input_path": "tests/cases/flow-endpoints.mmd",
+    "command": [
+      "/Users/jb/.hermes/node/bin/node",
+      "/private/tmp/llmaid-corpus-05-maid/out/cli.js",
+      "/Users/jb/dev/llmaid/tests/cases/flow-endpoints.mmd",
+      "--format",
+      "json"
+    ],
+    "exit_code": 0,
+    "stdout_utf8": "{\n  \"file\": \"/Users/jb/dev/llmaid/tests/cases/flow-endpoints.mmd\",\n  \"valid\": true,\n  \"errorCount\": 0,\n  \"warningCount\": 0,\n  \"errors\": [],\n  \"warnings\": [],\n  \"diagramCount\": 1\n}\n",
+    "stderr_utf8": ""
+  },
+  {
+    "case_id": "flow-crossing-order",
+    "input_path": "tests/cases/crossing-best-candidate.mmd",
+    "command": [
+      "/Users/jb/.hermes/node/bin/node",
+      "/private/tmp/llmaid-corpus-05-maid/out/cli.js",
+      "/Users/jb/dev/llmaid/tests/cases/crossing-best-candidate.mmd",
+      "--format",
+      "json"
+    ],
+    "exit_code": 0,
+    "stdout_utf8": "{\n  \"file\": \"/Users/jb/dev/llmaid/tests/cases/crossing-best-candidate.mmd\",\n  \"valid\": true,\n  \"errorCount\": 0,\n  \"warningCount\": 0,\n  \"errors\": [],\n  \"warnings\": [],\n  \"diagramCount\": 1\n}\n",
+    "stderr_utf8": ""
+  },
+  {
+    "case_id": "sequence-core",
+    "input_path": "tests/cases/sequence-core.mmd",
+    "command": [
+      "/Users/jb/.hermes/node/bin/node",
+      "/private/tmp/llmaid-corpus-05-maid/out/cli.js",
+      "/Users/jb/dev/llmaid/tests/cases/sequence-core.mmd",
+      "--format",
+      "json"
+    ],
+    "exit_code": 0,
+    "stdout_utf8": "{\n  \"file\": \"/Users/jb/dev/llmaid/tests/cases/sequence-core.mmd\",\n  \"valid\": true,\n  \"errorCount\": 0,\n  \"warningCount\": 0,\n  \"errors\": [],\n  \"warnings\": [],\n  \"diagramCount\": 1\n}\n",
+    "stderr_utf8": ""
+  },
+  {
+    "case_id": "sequence-compat",
+    "input_path": "tests/cases/sequence-compat.mmd",
+    "command": [
+      "/Users/jb/.hermes/node/bin/node",
+      "/private/tmp/llmaid-corpus-05-maid/out/cli.js",
+      "/Users/jb/dev/llmaid/tests/cases/sequence-compat.mmd",
+      "--format",
+      "json"
+    ],
+    "exit_code": 0,
+    "stdout_utf8": "{\n  \"file\": \"/Users/jb/dev/llmaid/tests/cases/sequence-compat.mmd\",\n  \"valid\": true,\n  \"errorCount\": 0,\n  \"warningCount\": 2,\n  \"errors\": [],\n  \"warnings\": [\n    {\n      \"line\": 9,\n      \"column\": 10,\n      \"severity\": \"warning\",\n      \"code\": \"SE-DEACTIVATE-NO-ACTIVE\",\n      \"message\": \"Message indicates '- (deactivate)' but 'Client' is not active.\",\n      \"hint\": \"Remove '-' or ensure 'activate Client' occurred before.\",\n      \"length\": 1\n    },\n    {\n      \"line\": 7,\n      \"column\": 1,\n      \"severity\": \"warning\",\n      \"code\": \"SE-ACTIVATION-UNBALANCED\",\n      \"message\": \"Unbalanced activation: 'Worker' was activated but not deactivated.\",\n      \"hint\": \"Add 'deactivate Worker' after the active section.\",\n      \"length\": 6\n    }\n  ],\n  \"diagramCount\": 1\n}\n",
+    "stderr_utf8": ""
+  },
+  {
+    "case_id": "sequence-controls",
+    "input_path": "tests/cases/sequence-blocks.mmd",
+    "command": [
+      "/Users/jb/.hermes/node/bin/node",
+      "/private/tmp/llmaid-corpus-05-maid/out/cli.js",
+      "/Users/jb/dev/llmaid/tests/cases/sequence-blocks.mmd",
+      "--format",
+      "json"
+    ],
+    "exit_code": 0,
+    "stdout_utf8": "{\n  \"file\": \"/Users/jb/dev/llmaid/tests/cases/sequence-blocks.mmd\",\n  \"valid\": true,\n  \"errorCount\": 0,\n  \"warningCount\": 0,\n  \"errors\": [],\n  \"warnings\": [],\n  \"diagramCount\": 1\n}\n",
+    "stderr_utf8": ""
+  },
+  {
+    "case_id": "state-core",
+    "input_path": "tests/cases/state-basic.mmd",
+    "command": [
+      "/Users/jb/.hermes/node/bin/node",
+      "/private/tmp/llmaid-corpus-05-maid/out/cli.js",
+      "/Users/jb/dev/llmaid/tests/cases/state-basic.mmd",
+      "--format",
+      "json"
+    ],
+    "exit_code": 0,
+    "stdout_utf8": "{\n  \"file\": \"/Users/jb/dev/llmaid/tests/cases/state-basic.mmd\",\n  \"valid\": true,\n  \"errorCount\": 0,\n  \"warningCount\": 0,\n  \"errors\": [],\n  \"warnings\": [],\n  \"diagramCount\": 1\n}\n",
+    "stderr_utf8": ""
+  },
+  {
+    "case_id": "class-relations",
+    "input_path": "tests/cases/class-relations.mmd",
+    "command": [
+      "/Users/jb/.hermes/node/bin/node",
+      "/private/tmp/llmaid-corpus-05-maid/out/cli.js",
+      "/Users/jb/dev/llmaid/tests/cases/class-relations.mmd",
+      "--format",
+      "json"
+    ],
+    "exit_code": 0,
+    "stdout_utf8": "{\n  \"file\": \"/Users/jb/dev/llmaid/tests/cases/class-relations.mmd\",\n  \"valid\": true,\n  \"errorCount\": 0,\n  \"warningCount\": 0,\n  \"errors\": [],\n  \"warnings\": [],\n  \"diagramCount\": 1\n}\n",
+    "stderr_utf8": ""
+  },
+  {
+    "case_id": "er-cardinalities",
+    "input_path": "tests/cases/er-cardinalities.mmd",
+    "command": [
+      "/Users/jb/.hermes/node/bin/node",
+      "/private/tmp/llmaid-corpus-05-maid/out/cli.js",
+      "/Users/jb/dev/llmaid/tests/cases/er-cardinalities.mmd",
+      "--format",
+      "json"
+    ],
+    "exit_code": 0,
+    "stdout_utf8": "{\n  \"file\": \"/Users/jb/dev/llmaid/tests/cases/er-cardinalities.mmd\",\n  \"valid\": true,\n  \"errorCount\": 0,\n  \"warningCount\": 0,\n  \"errors\": [],\n  \"warnings\": [],\n  \"diagramCount\": 1\n}\n",
+    "stderr_utf8": ""
+  },
+  {
+    "case_id": "mindmap-balanced",
+    "input_path": "tests/cases/mindmap-balanced.mmd",
+    "command": [
+      "/Users/jb/.hermes/node/bin/node",
+      "/private/tmp/llmaid-corpus-05-maid/out/cli.js",
+      "/Users/jb/dev/llmaid/tests/cases/mindmap-balanced.mmd",
+      "--format",
+      "json"
+    ],
+    "exit_code": 0,
+    "stdout_utf8": "{\n  \"file\": \"/Users/jb/dev/llmaid/tests/cases/mindmap-balanced.mmd\",\n  \"valid\": true,\n  \"errorCount\": 0,\n  \"warningCount\": 0,\n  \"errors\": [],\n  \"warnings\": [],\n  \"diagramCount\": 1\n}\n",
+    "stderr_utf8": ""
+  },
+  {
+    "case_id": "timeline-sectioned",
+    "input_path": "tests/cases/timeline-sectioned.mmd",
+    "command": [
+      "/Users/jb/.hermes/node/bin/node",
+      "/private/tmp/llmaid-corpus-05-maid/out/cli.js",
+      "/Users/jb/dev/llmaid/tests/cases/timeline-sectioned.mmd",
+      "--format",
+      "json"
+    ],
+    "exit_code": 0,
+    "stdout_utf8": "{\n  \"file\": \"/Users/jb/dev/llmaid/tests/cases/timeline-sectioned.mmd\",\n  \"valid\": true,\n  \"errorCount\": 0,\n  \"warningCount\": 0,\n  \"errors\": [],\n  \"warnings\": [],\n  \"diagramCount\": 1\n}\n",
+    "stderr_utf8": ""
+  }
+]

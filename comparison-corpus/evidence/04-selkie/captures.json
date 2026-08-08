@@ -1,0 +1,226 @@
+[
+  {
+    "case_id": "flow-pipeline",
+    "input_path": "tests/cases/pipeline.mmd",
+    "command": [
+      "/private/tmp/llmaid-corpus-04-target/release/selkie",
+      "-i",
+      "/Users/jb/dev/llmaid/tests/cases/pipeline.mmd",
+      "-o",
+      "-",
+      "-e",
+      "ascii"
+    ],
+    "exit_code": 0,
+    "stdout_utf8": "\n ┌─────────┐⣀⣀⣀⣀⣀⣀⣀⣀⣀┌──────────────┐⣀⣀⣀⣀⣀⣀⣀⣀⣀⣀┌────────────┐⣀⣀⣀⣀⣀⣀⣀⣀⣀⣀┌────────┐\n │ source  │  scan  ▶│  Vec<Token>  │   parse ▶│  Expr AST  │   eval  ▶│ Value  │\n └─────────┘         └──────────────┘          └────────────┘          └────────┘\n",
+    "stderr_utf8": ""
+  },
+  {
+    "case_id": "flow-edge-labels",
+    "input_path": "tests/cases/edge-labels.mmd",
+    "command": [
+      "/private/tmp/llmaid-corpus-04-target/release/selkie",
+      "-i",
+      "/Users/jb/dev/llmaid/tests/cases/edge-labels.mmd",
+      "-o",
+      "-",
+      "-e",
+      "ascii"
+    ],
+    "exit_code": 0,
+    "stdout_utf8": "          ⡔⠁ ⠉⠒⠤⣀\n        scan   ▶┌────┐⢀⣀⣀⣀\n       ⢠⠊      ⢀│ B  │   ⠈⢆\n      ⡰⠁   ⢀⡠⠔⠊⠁└────┘    ⠈⢆\n     ⠜  ⣀retry             ⠈⢆\n┌────┐◀⠉                    ⠈⢆\n│ A  │                       ⠈⢆\n└────┘⠈⠒⠤⡀                    ▼\n     ▲⢄  ⠈⠑⠢⠤⠤⠤⠤⠤⠤⠤⠤⠤⠤⠤⠤⠤⠤⠤⠤⠤┌────┐\n      ⠈⢢       emit         ▶│ C  │\n        ⠣⡀                  ⢀└────┘\n         ⠑⡄                ⡠⠊\n          ⠈⢆⣀⣀⣀⣀⣀⣀⣀⣀⣀⣀⣀⣀⣀⣀⠜\n",
+    "stderr_utf8": ""
+  },
+  {
+    "case_id": "flow-scanner",
+    "input_path": "tests/cases/scanner-quoted-entities.mmd",
+    "command": [
+      "/private/tmp/llmaid-corpus-04-target/release/selkie",
+      "-i",
+      "/Users/jb/dev/llmaid/tests/cases/scanner-quoted-entities.mmd",
+      "-o",
+      "-",
+      "-e",
+      "ascii"
+    ],
+    "exit_code": 1,
+    "stdout_utf8": "",
+    "stderr_utf8": "Error: Parse error: Parse error:  --> 1:81\n  |\n1 | flowchart LR; A[\"cache[key]; AT&amp;T %% literal\"] --> B(\"call(foo); #x41;\"); C[AT&amp;T #quot;] --> D[#35;] %% trailing comment; E[ignored]\n  |                                                                                 ^---\n  |\n  = expected quoted_string or md_string\n"
+  },
+  {
+    "case_id": "flow-subgraph-endpoints",
+    "input_path": "tests/cases/subgraph-endpoints.mmd",
+    "command": [
+      "/private/tmp/llmaid-corpus-04-target/release/selkie",
+      "-i",
+      "/Users/jb/dev/llmaid/tests/cases/subgraph-endpoints.mmd",
+      "-o",
+      "-",
+      "-e",
+      "ascii"
+    ],
+    "exit_code": 0,
+    "stdout_utf8": "╭─Platform─────────────────────────╮\n│                                  │\n│                                  │\n│   ┌────────┐        ┌─────────┐  │\n│   │ Build  │⠒⠒⠒⠒⠒⠒⠒▶│ Verify  │  │\n│   └────────┘        └─────────┘  │\n│                                  │\n╰──────────────────────────────────╯\n\n\n\n    ┌─────────┐      ┌──────────┐          ┌──────────┐\n    │ Source  │⠤⠤⠤⠤⠤▶│ workers  │⠤⠤⠤⠤⠤⠤⠤⠤⠤▶│ Publish  │\n    └─────────┘      └──────────┘          └──────────┘\n",
+    "stderr_utf8": ""
+  },
+  {
+    "case_id": "flow-terminal-decorations",
+    "input_path": "tests/cases/flow-endpoints.mmd",
+    "command": [
+      "/private/tmp/llmaid-corpus-04-target/release/selkie",
+      "-i",
+      "/Users/jb/dev/llmaid/tests/cases/flow-endpoints.mmd",
+      "-o",
+      "-",
+      "-e",
+      "ascii"
+    ],
+    "exit_code": 0,
+    "stdout_utf8": "\n┌────┐⢀⣀⣀⣀⣀⣀⣀┌────┐⣀⣀⣀⣀⣀⣀┌────┐⢀⣀⣀⣀⣀⣀⣀┌────┐\n│ A  │      ▶│ B  │     ▶│ C  │      ▶│ D  │\n└────┘       └────┘      └────┘       └────┘\n",
+    "stderr_utf8": ""
+  },
+  {
+    "case_id": "flow-crossing-order",
+    "input_path": "tests/cases/crossing-best-candidate.mmd",
+    "command": [
+      "/private/tmp/llmaid-corpus-04-target/release/selkie",
+      "-i",
+      "/Users/jb/dev/llmaid/tests/cases/crossing-best-candidate.mmd",
+      "-o",
+      "-",
+      "-e",
+      "ascii"
+    ],
+    "exit_code": 0,
+    "stdout_utf8": "\n         ⢀⣀⣀⣀┌────┐\n       ⢀⠔⠁  ▶│ E  │\n      ⠐⠁     └────┘\n┌────┐\n│ A  │\n└────┘⠠⡀\n       ⠈⠢⡀   ┌────┐\n         ⠈⠉⠉▶│ F  │\n             └────┘\n\n\n\n\n┌────┐⠠⠤⠤⠤⠤⠤⠤┌────┐⠤⠤⠤⠤⠤⠤┌────┐\n│ B  │      ▶│ C  │     ▶│ D  │\n└────┘       └────┘      └────┘\n",
+    "stderr_utf8": ""
+  },
+  {
+    "case_id": "sequence-core",
+    "input_path": "tests/cases/sequence-core.mmd",
+    "command": [
+      "/private/tmp/llmaid-corpus-04-target/release/selkie",
+      "-i",
+      "/Users/jb/dev/llmaid/tests/cases/sequence-core.mmd",
+      "-o",
+      "-",
+      "-e",
+      "ascii"
+    ],
+    "exit_code": 0,
+    "stdout_utf8": " ┌──────────────────┐    ┌───────────────────┐\n │      Client      │    │  Application API  │\n └──────────────────┘    └───────────────────┘\n           │        request        │\n           │───────────────────────>\n           │       response        │\n           <·······················│\n           │                       │\n           │                       │\n ┌──────────────────┐    ┌───────────────────┐\n │      Client      │    │  Application API  │\n └──────────────────┘    └───────────────────┘\n",
+    "stderr_utf8": ""
+  },
+  {
+    "case_id": "sequence-compat",
+    "input_path": "tests/cases/sequence-compat.mmd",
+    "command": [
+      "/private/tmp/llmaid-corpus-04-target/release/selkie",
+      "-i",
+      "/Users/jb/dev/llmaid/tests/cases/sequence-compat.mmd",
+      "-o",
+      "-",
+      "-e",
+      "ascii"
+    ],
+    "exit_code": 0,
+    "stdout_utf8": " ┌──────────────────┐    ┌──────────────────┐    ┌──────────────────┐\n │      Client      │    │       API        │    │      Worker      │\n └──────────────────┘    └──────────────────┘    └──────────────────┘\n           │         call          │                       │\n           │───────────────────────>                       │\n           │                       │         work          │\n           │                       │───────────────────────>\n           │                       │         done          │\n           │                       <·······················│\n           │         reply         │                       │\n           <·······················│                       │\n           │                       │                       │\n           │─────┐ self call       │                       │\n           │     │   fire          │                       │\n           <───────────────────────>                       │\n           │         trace         │                       │\n           <·······················│                       │\n           │         stop          │                       │\n           │───────────────────────>                       │\n           │      dashed stop      │                       │\n           <·······················│                       │\n           │         open          │                       │\n           │───────────────────────>                       │\n           │      dashed open      │                       │\n           <·······················│                       │\n           │        duplex         │                       │\n           │───────────────────────>                       │\n           │     dashed duplex     │                       │\n           <───────────────────────│                       │\n           │        resume         │                       │\n           │───────────────────────>                       │\n           │        finish         │                       │\n           <·······················│                       │\n           │                       │                       │\n           │                       │                       │\n ┌──────────────────┐    ┌──────────────────┐    ┌──────────────────┐\n │      Client      │    │       API        │    │      Worker      │\n └──────────────────┘    └──────────────────┘    └──────────────────┘\n",
+    "stderr_utf8": ""
+  },
+  {
+    "case_id": "sequence-controls",
+    "input_path": "tests/cases/sequence-blocks.mmd",
+    "command": [
+      "/private/tmp/llmaid-corpus-04-target/release/selkie",
+      "-i",
+      "/Users/jb/dev/llmaid/tests/cases/sequence-blocks.mmd",
+      "-o",
+      "-",
+      "-e",
+      "ascii"
+    ],
+    "exit_code": 0,
+    "stdout_utf8": " ┌──────────────────┐    ┌──────────────────┐\n │      Client      │    │       API        │\n └──────────────────┘    └──────────────────┘\n           │                       │\n[loop Retry request]               │\n           │        request        │\n           │───────────────────────>\n           │                       │\n[alt accepted]                     │\n           │        success        │\n           <·······················│\n           │                       │\n- - [rejected] - -                 │\n           │                       │\n[opt retryable]                    │\n           │         retry         │\n           <·······················│\n           │                       │\n[end]      │                       │\n           │                       │\n[end]      │                       │\n           │                       │\n[end]      │                       │\n           │                       │\n           │                       │\n ┌──────────────────┐    ┌──────────────────┐\n │      Client      │    │       API        │\n └──────────────────┘    └──────────────────┘\n",
+    "stderr_utf8": ""
+  },
+  {
+    "case_id": "state-core",
+    "input_path": "tests/cases/state-basic.mmd",
+    "command": [
+      "/private/tmp/llmaid-corpus-04-target/release/selkie",
+      "-i",
+      "/Users/jb/dev/llmaid/tests/cases/state-basic.mmd",
+      "-o",
+      "-",
+      "-e",
+      "ascii"
+    ],
+    "exit_code": 0,
+    "stdout_utf8": "                      ⢀⢄\n               request received\n                  ⢀⠔⠁     ⠈⠢⡀\n                ⢀⠔⠁         ⠈⠒⢄\n                ⠁              ▶\n  ⣀⣀⣀⣀⣀⣀╭─────────╮         ╭────────────╮⣀⣀⣀⣀⣀⣀⣀⣀⣀⣀\n ●     ▶│ Waiting │         │ Processing │complete▶ ◉\n        ╰─────────╯         ╰────────────╯\n                ▲⠈⠢⡀       ⢀⠔⠊\n                   ⠈⠢⡀   ⢀⠔⠁\n                     ⠈⠢⡠⠊⠁\n                     retry\n",
+    "stderr_utf8": ""
+  },
+  {
+    "case_id": "class-relations",
+    "input_path": "tests/cases/class-relations.mmd",
+    "command": [
+      "/private/tmp/llmaid-corpus-04-target/release/selkie",
+      "-i",
+      "/Users/jb/dev/llmaid/tests/cases/class-relations.mmd",
+      "-o",
+      "-",
+      "-e",
+      "ascii"
+    ],
+    "exit_code": 0,
+    "stdout_utf8": "┌──────┐          ┌─────────┐          ┌────────┐         ┌──────┐          ┌──────────┐\n│ Base │⠤⠤⠤⠤⠤⠤⠤⠤⠤⠤│ Service │⠤⠤⠤⠤⠤⠤⠤⠤⠤⠤│ Worker │⠤⠤⠤⠤⠤⠤⠤⠤⠤│ Port │⠠⠤⠤⠤⠤⠤⠤⠤⠤⠤│ Contract │\n└──────┘ inherits▶└─────────┘   owns  ▶└────────┘  calls ▶└──────┘implements└──────────┘\n",
+    "stderr_utf8": ""
+  },
+  {
+    "case_id": "er-cardinalities",
+    "input_path": "tests/cases/er-cardinalities.mmd",
+    "command": [
+      "/private/tmp/llmaid-corpus-04-target/release/selkie",
+      "-i",
+      "/Users/jb/dev/llmaid/tests/cases/er-cardinalities.mmd",
+      "-o",
+      "-",
+      "-e",
+      "ascii"
+    ],
+    "exit_code": 0,
+    "stdout_utf8": "┌───────────┐             ┌───────────┐              ┌───────────┐             ┌───────────┐             ┌───────────┐\n│     A     │⣀⣀⣀⣀⣀⣀⣀⣀⣀⣀⣀⣀⣀│     B     │⣀⣀⣀⣀⣀⣀⣀⣀⣀⣀⣀⣀⣀⣀│     C     │⣀⣀⣀⣀⣀⣀⣀⣀⣀⣀⣀⣀⣀│     D     │⣀⣀⣀⣀⣀⣀⣀⣀⣀⣀⣀⣀⣀│     E     │\n└───────────┘   exactly  ▶└───────────┘   optional  ▶└───────────┘    many    ▶└───────────┘     at     ▶└───────────┘\n\n\n\n\n\n\n\n\n\n┌───────────┐\n│   least   │\n└───────────┘\n\n\n\n\n\n\n\n\n\n\n┌───────────┐\n│    one    │\n└───────────┘\n",
+    "stderr_utf8": ""
+  },
+  {
+    "case_id": "mindmap-balanced",
+    "input_path": "tests/cases/mindmap-balanced.mmd",
+    "command": [
+      "/private/tmp/llmaid-corpus-04-target/release/selkie",
+      "-i",
+      "/Users/jb/dev/llmaid/tests/cases/mindmap-balanced.mmd",
+      "-o",
+      "-",
+      "-e",
+      "ascii"
+    ],
+    "exit_code": 0,
+    "stdout_utf8": "o Agent loop o\n├── Understand\n│   ├── Read contracts\n│   └── Inspect code\n└── Build\n    ├── Test first\n    └── Verify output\n",
+    "stderr_utf8": ""
+  },
+  {
+    "case_id": "timeline-sectioned",
+    "input_path": "tests/cases/timeline-sectioned.mmd",
+    "command": [
+      "/private/tmp/llmaid-corpus-04-target/release/selkie",
+      "-i",
+      "/Users/jb/dev/llmaid/tests/cases/timeline-sectioned.mmd",
+      "-o",
+      "-",
+      "-e",
+      "ascii"
+    ],
+    "exit_code": 0,
+    "stdout_utf8": "Delivery roadmap\n────────────────────────────────────────\n\n  ┌─ Foundation ─┐\n  │ ◆ Q1\n  │   ├─ Parser\n  │ ◆ Q2\n  │   ├─ Renderer\n\n  ┌─ Adoption ─┐\n  │ ◆ Q3\n  │   ├─ Documentation\n  │ ◆ Q4\n  │   ├─ Release\n  └────────┘\n",
+    "stderr_utf8": ""
+  }
+]
